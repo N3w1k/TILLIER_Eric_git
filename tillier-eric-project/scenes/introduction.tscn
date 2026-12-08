@@ -24,7 +24,7 @@ texture = ExtResource("3_e1131")
 position = Vector2(960, 540)
 texture = ExtResource("4_b17ev")
 
-[node name="StudioName" type="Sprite2D" parent="." unique_id=1014055096]
+[node name="Studiobrand" type="Sprite2D" parent="." unique_id=1014055096]
 position = Vector2(960, 540)
 texture = ExtResource("5_uycjf")
 
