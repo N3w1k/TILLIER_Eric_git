@@ -1,3 +1,15 @@
 [gd_scene format=3 uid="uid://s3ykucybe88c"]
 
-[node name="Node2D" type="Node2D" unique_id=1382890658]
+[node name="Introduction" type="Node2D" unique_id=1382890658]
+
+[node name="IntroductionMusic" type="AudioStreamPlayer2D" parent="." unique_id=402939837]
+
+[node name="BlackScreen" type="Sprite2D" parent="." unique_id=291092343]
+
+[node name="ProjectName" type="Sprite2D" parent="." unique_id=2066496754]
+
+[node name="HeajLogo" type="Sprite2D" parent="." unique_id=926086087]
+
+[node name="StudioName" type="Sprite2D" parent="." unique_id=1014055096]
+
+[node name="GameName" type="Sprite2D" parent="." unique_id=91926659]
