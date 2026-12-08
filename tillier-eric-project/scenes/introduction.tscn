@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://s3ykucybe88c"]
 
 [ext_resource type="AudioStream" uid="uid://bcd3ddqlqnlxb" path="res://assets/music/introduction_music.mp3" id="1_e7oap"]
+[ext_resource type="Script" uid="uid://bnf6wvkqegj53" path="res://scripts/introduction.gd" id="1_k15ss"]
+[ext_resource type="PackedScene" uid="uid://c6o8q51v43xlw" path="res://scenes/main.tscn" id="2_e1131"]
 [ext_resource type="Texture2D" uid="uid://0xtfe8t5efd8" path="res://assets/introduction/black_screen.jpg" id="2_k15ss"]
 [ext_resource type="Texture2D" uid="uid://bodjtbyc4ivka" path="res://assets/introduction/project_name.jpg" id="3_e1131"]
 [ext_resource type="Texture2D" uid="uid://c52iby3sxc8qc" path="res://assets/introduction/heaj_logo.jpg" id="4_b17ev"]
@@ -8,26 +10,28 @@
 [ext_resource type="Texture2D" uid="uid://sys35noevw6v" path="res://assets/introduction/game_name.jpg" id="6_4fbsd"]
 
 [node name="Introduction" type="Node2D" unique_id=1382890658]
+script = ExtResource("1_k15ss")
+target_scene = ExtResource("2_e1131")
 
 [node name="IntroductionMusic" type="AudioStreamPlayer2D" parent="." unique_id=402939837]
 stream = ExtResource("1_e7oap")
 
-[node name="BlackScreen" type="Sprite2D" parent="." unique_id=291092343]
+[node name="GameName" type="Sprite2D" parent="." unique_id=91926659]
 position = Vector2(960, 540)
-texture = ExtResource("2_k15ss")
-
-[node name="ProjectName" type="Sprite2D" parent="." unique_id=2066496754]
-position = Vector2(960, 540)
-texture = ExtResource("3_e1131")
-
-[node name="HeajLogo" type="Sprite2D" parent="." unique_id=926086087]
-position = Vector2(960, 540)
-texture = ExtResource("4_b17ev")
+texture = ExtResource("6_4fbsd")
 
 [node name="Studiobrand" type="Sprite2D" parent="." unique_id=1014055096]
 position = Vector2(960, 540)
 texture = ExtResource("5_uycjf")
 
-[node name="GameName" type="Sprite2D" parent="." unique_id=91926659]
+[node name="HeajLogo" type="Sprite2D" parent="." unique_id=926086087]
 position = Vector2(960, 540)
-texture = ExtResource("6_4fbsd")
+texture = ExtResource("4_b17ev")
+
+[node name="ProjectName" type="Sprite2D" parent="." unique_id=2066496754]
+position = Vector2(960, 540)
+texture = ExtResource("3_e1131")
+
+[node name="BlackScreen" type="Sprite2D" parent="." unique_id=291092343]
+position = Vector2(960, 540)
+texture = ExtResource("2_k15ss")
