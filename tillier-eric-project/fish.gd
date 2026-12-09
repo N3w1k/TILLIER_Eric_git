@@ -19,7 +19,7 @@ func _move_fish(direction: Vector2, angle: float, speed: float, delta: float) ->
 	self.position += direction.rotated(angle) * speed * delta
 
 
-func _orient_fish () -> Vector2:
+func _orient_fish () -> void:
 	var screen: Rect2 = get_viewport_rect()
 	var direction: Vector2
 	if self.position.x < screen.position.x:
@@ -29,4 +29,17 @@ func _orient_fish () -> Vector2:
 		direction = Vector2.LEFT * 5
 		$FishTexture.flip_h = true
 	fish_direction = direction
-	return fish_direction
+
+
+
+#func _orient_fish () -> Vector2:
+	#var screen: Rect2 = get_viewport_rect()
+	#var direction: Vector2
+	#if self.position.x < screen.position.x:
+		#direction = Vector2.RIGHT * 5
+		#$FishTexture.flip_h = false
+	#if self.position.x > screen.end.x:
+		#direction = Vector2.LEFT * 5
+		#$FishTexture.flip_h = true
+	#fish_direction = direction
+	#return fish_direction

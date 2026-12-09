@@ -14,4 +14,4 @@ position = Vector2(960, 540)
 texture = ExtResource("1_25qou")
 
 [node name="Fish" parent="." unique_id=134401352 instance=ExtResource("3_tvtxm")]
-position = Vector2(2005, 306)
+position = Vector2(-70, 348)
