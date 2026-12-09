@@ -1,8 +1,12 @@
 [gd_scene format=3 uid="uid://m05p7owdegcq"]
 
 [ext_resource type="Texture2D" uid="uid://ceoxist3kkaua" path="res://assets/background/main_background.jpg" id="1_25qou"]
+[ext_resource type="AudioStream" uid="uid://dbctbl1ahn8sy" path="res://assets/music/main_background_music.mp3" id="1_dsutm"]
 
 [node name="MainBackground" type="Node2D" unique_id=1614635249]
+
+[node name="MainBackgroundMusic" type="AudioStreamPlayer2D" parent="." unique_id=648240412]
+stream = ExtResource("1_dsutm")
 
 [node name="Background" type="Sprite2D" parent="." unique_id=1311427835]
 position = Vector2(960, 540)
