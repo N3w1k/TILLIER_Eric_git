@@ -5,7 +5,6 @@
 
 [node name="Fish" type="Node2D" unique_id=134401352]
 script = ExtResource("1_n6yr6")
-fish_speed = 10.0
 
 [node name="FishTexture" type="Sprite2D" parent="." unique_id=131300015]
 texture = ExtResource("2_8g0i4")

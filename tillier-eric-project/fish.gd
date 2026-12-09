@@ -3,8 +3,9 @@ extends Node2D
 ##This class will be used for the fishes.
 
 var fish_direction: Vector2
-@export var fish_speed: float
-@export var fish_angle: float
+var fish_speed: float = randf_range(50.0, 400.0)
+var fish_angle: float = randf_range(-1.0, 1.0)
+
 
 func _ready() -> void:
 	_orient_fish()
@@ -23,23 +24,9 @@ func _orient_fish () -> void:
 	var screen: Rect2 = get_viewport_rect()
 	var direction: Vector2
 	if self.position.x < screen.position.x:
-		direction = Vector2.RIGHT * 5
+		direction = Vector2.RIGHT 
 		$FishTexture.flip_h = false
 	if self.position.x > screen.end.x:
-		direction = Vector2.LEFT * 5
+		direction = Vector2.LEFT 
 		$FishTexture.flip_h = true
 	fish_direction = direction
-
-
-
-#func _orient_fish () -> Vector2:
-	#var screen: Rect2 = get_viewport_rect()
-	#var direction: Vector2
-	#if self.position.x < screen.position.x:
-		#direction = Vector2.RIGHT * 5
-		#$FishTexture.flip_h = false
-	#if self.position.x > screen.end.x:
-		#direction = Vector2.LEFT * 5
-		#$FishTexture.flip_h = true
-	#fish_direction = direction
-	#return fish_direction
