@@ -1,8 +1,8 @@
 class_name Fish
-extends Node
+extends Node2D
 ##This class will be used for the fishes.
 
-@export var fish_direction: Vector2
+var fish_direction: Vector2
 @export var fish_speed: float
 @export var fish_angle: float
 
@@ -21,15 +21,12 @@ func _move_fish(direction: Vector2, angle: float, speed: float, delta: float) ->
 
 func _orient_fish () -> Vector2:
 	var screen: Rect2 = get_viewport_rect()
-	if self.position < screen.position.x:
-		fish_direction = Vector2.RIGHT
-		self.flip_h = false
-	if self.position > screen.end.x:
-		fish_direction = Vector2.LEFT
-		self.flip_h = true
+	var direction: Vector2
+	if self.position.x < screen.position.x:
+		direction = Vector2.RIGHT * 5
+		$FishTexture.flip_h = false
+	if self.position.x > screen.end.x:
+		direction = Vector2.LEFT * 5
+		$FishTexture.flip_h = true
+	fish_direction = direction
 	return fish_direction
-
-
-	#var margin := new_drop.margin
-	#print("Drop of type %s has margin %d" % [new_drop.get_class(), margin])
-	#new_drop.global_position.x = randf_range(screen.position.x + margin, screen.end.x - margin)
