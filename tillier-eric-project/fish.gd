@@ -8,6 +8,7 @@ var fish_angle: float = randf_range(-1.0, 1.0)
 
 
 func _ready() -> void:
+	_scale_fish()
 	_orient_fish()
 	pass
 
@@ -30,3 +31,7 @@ func _orient_fish () -> void:
 		direction = Vector2.LEFT 
 		$FishTexture.flip_h = true
 	fish_direction = direction
+
+func _scale_fish () -> void:
+	var _fish_scale: float = randf_range(0.5,2.0)
+	$FishTexture.scale = Vector2.ONE * _fish_scale
