@@ -13,5 +13,10 @@ stream = ExtResource("1_dsutm")
 position = Vector2(960, 540)
 texture = ExtResource("1_25qou")
 
+<<<<<<< HEAD
 [node name="FishMain" parent="." unique_id=134401352 instance=ExtResource("3_tvtxm")]
 position = Vector2(491, 600)
+=======
+[node name="Fish" parent="." unique_id=134401352 instance=ExtResource("3_tvtxm")]
+position = Vector2(1267, 519)
+>>>>>>> parent of df6101f ([Update Fish.gd] Coding func _texture_fish)
