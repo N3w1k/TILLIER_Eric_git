@@ -1,8 +1,0 @@
-[gd_scene format=3 uid="uid://cb4pso07s2swy"]
-
-[ext_resource type="Script" uid="uid://ctwbmcl062nfo" path="res://scripts/background_fish.gd" id="1_8g0i4"]
-
-[node name="Fish" type="Node2D" unique_id=134401352]
-script = ExtResource("1_8g0i4")
-
-[node name="FishTexture" type="Sprite2D" parent="." unique_id=131300015]

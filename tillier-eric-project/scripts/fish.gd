@@ -1,5 +1,5 @@
 class_name Fish
-extends Node2D
+extends Area2D
 ## Used for the spawning of fishes.
 
 ## List of fishes texture.
@@ -32,16 +32,17 @@ func _orient_fish () -> void:
 		self.rotation_degrees = angle
 	else:
 		self.rotation_degrees = angle + 180.0
-		$FishTexture.flip_v = true
+		$FishSprite.flip_v = true
 
 ## Give a random scale to the fish. 
 func _scale_fish () -> void:
-	var _fish_scale: float = randf_range(0.5,1.5) ## Random scale. 
-	$FishTexture.scale = Vector2.ONE * _fish_scale
+	var fish_scale: float = randf_range(0.5,1.5) ## Random scale. 
+	$FishSprite.scale = Vector2.ONE * fish_scale
+	$CollisionShape2D.scale  = Vector2.ONE * fish_scale
 
 ## Add a random texture to the fish. 
 func _texture_fish () -> void: 
-	$FishTexture.texture = fish_texture.pick_random()
+	$FishSprite.texture = fish_texture.pick_random()
 	pass
 
 
@@ -49,10 +50,10 @@ func _texture_fish () -> void:
 func _debug_fish () -> void: 
 	## Dictionary of the fish stats.
 	var _fish_stats  := {
-		"Texture": $FishTexture.texture,
+		"Texture": $FishSprite.texture,
 		"ID": self.get_instance_id(),
 		"Position": self.position, 
-		"Scale":  $FishTexture.scale,
+		"Scale":  $FishSprite.scale,
 		"Orientation": self.rotation_degrees,
 		"Speed": fish_speed, 
 		} 

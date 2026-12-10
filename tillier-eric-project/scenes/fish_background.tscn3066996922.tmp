@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://cb4pso07s2swy"]
+
+[ext_resource type="Texture2D" uid="uid://bqie2b0vnxpxs" path="res://assets/fish/fish_orange.png" id="1_n6yr6"]
+[ext_resource type="Script" uid="uid://ctwbmcl062nfo" path="res://scripts/background_fish.gd" id="1_ql16p"]
+[ext_resource type="Texture2D" uid="uid://bwjx0u1wvxghk" path="res://assets/fish/fish_red.png" id="2_oo16s"]
+[ext_resource type="Texture2D" uid="uid://cdw4i874h63h" path="res://assets/fish/fish_blue.png" id="3_1x1m4"]
+[ext_resource type="Texture2D" uid="uid://c6xdpdlh7b54l" path="res://assets/fish/fish_pink.png" id="4_7vqnf"]
+[ext_resource type="Texture2D" uid="uid://d3yqixogbnkpx" path="res://assets/fish/fish_brown.png" id="5_ugw0q"]
+[ext_resource type="Texture2D" uid="uid://bka7w7fgc6j5e" path="res://assets/fish/fish_green.png" id="6_nqae4"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_tgpmw"]
+radius = 62.008064
+
+[node name="FishBackground" type="Area2D" unique_id=1670019052]
+script = ExtResource("1_ql16p")
+fish_texture = Array[Texture]([ExtResource("2_oo16s"), ExtResource("3_1x1m4"), ExtResource("4_7vqnf"), ExtResource("5_ugw0q"), ExtResource("6_nqae4"), ExtResource("1_n6yr6")])
+
+[node name="FishSprite" type="Sprite2D" parent="." unique_id=1680499473]
+texture = ExtResource("1_n6yr6")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=851741646]
+shape = SubResource("CircleShape2D_tgpmw")
