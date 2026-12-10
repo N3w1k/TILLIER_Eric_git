@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://m05p7owdegcq"]
+
+[ext_resource type="Texture2D" uid="uid://ceoxist3kkaua" path="res://assets/background/main_background.jpg" id="1_25qou"]
+[ext_resource type="AudioStream" uid="uid://dbctbl1ahn8sy" path="res://assets/music/main_background_music.mp3" id="1_dsutm"]
+[ext_resource type="PackedScene" uid="uid://cb4pso07s2swy" path="res://scenes/fish.tscn" id="3_tvtxm"]
+[ext_resource type="Texture2D" uid="uid://dw5enqsw6klvt" path="res://assets/fish/fish_blue_outline.png" id="4_hki0b"]
+[ext_resource type="Texture2D" uid="uid://ckgl2blpa436n" path="res://assets/fish/fish_brown_outline.png" id="5_pb8wb"]
+
+[node name="MainBackground" type="Node2D" unique_id=1614635249]
+
+[node name="MainBackgroundMusic" type="AudioStreamPlayer2D" parent="." unique_id=648240412]
+stream = ExtResource("1_dsutm")
+
+[node name="Background" type="Sprite2D" parent="." unique_id=1311427835]
+position = Vector2(960, 540)
+texture = ExtResource("1_25qou")
+
+[node name="Fish" parent="." unique_id=1254429765 instance=ExtResource("3_tvtxm")]
+position = Vector2(454, 471)
+fish_type = Array[Texture]([ExtResource("4_hki0b"), ExtResource("5_pb8wb")])
