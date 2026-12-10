@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://cb4pso07s2swy"]
 
-[ext_resource type="Script" uid="uid://deagy5nvqjdhy" path="res://scenes/mainfish.gd" id="1_8g0i4"]
+[ext_resource type="Script" uid="uid://d2rj03fi53gwq" path="res://fish.gd" id="1_n6yr6"]
 [ext_resource type="Texture2D" uid="uid://cdw4i874h63h" path="res://assets/fish/fish_blue.png" id="2_8g0i4"]
 
 [node name="Fish" type="Node2D" unique_id=134401352]
-script = ExtResource("1_8g0i4")
+script = ExtResource("1_n6yr6")
 
 [node name="FishTexture" type="Sprite2D" parent="." unique_id=131300015]
 texture = ExtResource("2_8g0i4")
