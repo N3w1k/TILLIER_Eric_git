@@ -27,7 +27,7 @@ func _orient_fish () -> void:
 	if self.position.x < screen.position.x:
 		direction = Vector2.RIGHT 
 		$FishTexture.flip_h = false
-	if self.position.x > screen.end.x:
+	else:
 		direction = Vector2.LEFT 
 		$FishTexture.flip_h = true
 	fish_direction = direction
