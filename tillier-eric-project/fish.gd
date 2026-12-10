@@ -2,12 +2,15 @@ class_name Fish
 extends Node2D
 ## Used for the spawning of fishes.
 
+## List of fishes texture.
+@export var fish_texture: Array[Texture]
+
 ## Used to give the fish a random speed. 
-var fish_speed: float 
+var fish_speed: float = randf_range(50.0, 400.0) 
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	_texture_fish()
+	_texture_fish(fish_texture)
 	_scale_fish()
 	_orient_fish()
 	_debug_fish()
@@ -29,18 +32,18 @@ func _orient_fish () -> void:
 		self.rotation_degrees = angle
 	else:
 		self.rotation_degrees = angle + 180.0
-		#get_child(0).flip_v = true
+		$FishTexture.flip_v = true
 
 ## Give a random scale to the fish. 
 func _scale_fish () -> void:
 	var _fish_scale: float = randf_range(0.5,1.5) ## Random scale. 
-	scale = Vector2.ONE * _fish_scale
+	$FishTexture.scale = Vector2.ONE * _fish_scale
 
 ## Add a random texture to the fish. 
-func _texture_fish () -> void: 
-	var fish_texture: Array [Texture] = [preload("uid://ckgl2blpa436n")]
-	fish_texture.pick_random()
+func _texture_fish (list: Array) -> void: 
+	$FishTexture.texture = list.pick_random()
 	pass
+
 
 ## Debug fish.
 func _debug_fish () -> void: 
