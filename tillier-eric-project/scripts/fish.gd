@@ -10,7 +10,7 @@ var fish_speed: float = randf_range(50.0, 400.0)
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	_texture_fish(fish_texture)
+	_texture_fish()
 	_scale_fish()
 	_orient_fish()
 	_debug_fish()
@@ -40,8 +40,8 @@ func _scale_fish () -> void:
 	$FishTexture.scale = Vector2.ONE * _fish_scale
 
 ## Add a random texture to the fish. 
-func _texture_fish (list: Array) -> void: 
-	$FishTexture.texture = list.pick_random()
+func _texture_fish () -> void: 
+	$FishTexture.texture = fish_texture.pick_random()
 	pass
 
 
