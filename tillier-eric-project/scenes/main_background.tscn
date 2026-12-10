@@ -20,5 +20,5 @@ position = Vector2(960, 540)
 texture = ExtResource("1_25qou")
 
 [node name="Fish" parent="." unique_id=134401352 instance=ExtResource("3_tvtxm")]
-position = Vector2(-110, 505)
+position = Vector2(2058, 572)
 fish_texture = Array[Texture]([ExtResource("4_hki0b"), ExtResource("5_pb8wb"), ExtResource("6_4p21a"), ExtResource("7_jsq61"), ExtResource("8_v2vk0"), ExtResource("9_n2mky")])

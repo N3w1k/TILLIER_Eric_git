@@ -11,11 +11,9 @@ func _ready() -> void:
 	_debug_fish()
 
 
-
 func _process(_delta: float) -> void:
 	_move_fish(speed,_delta)
 	_flee_player()
-
 
 
 func _flee_player() -> void:
