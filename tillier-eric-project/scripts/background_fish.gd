@@ -27,20 +27,3 @@ func _flee_player() -> void:
 			$FishSprite.flip_v = false
 		else:
 			$FishSprite.flip_v = true
-
-
-
-
-#func _flee_player() -> void:
-	#var shape = $CollisionShape2D.get_shape()
-	#var zone : Rect2 = shape.get_rect()
-	#if zone.has_point(get_local_mouse_position()) == true and $FishSprite.flip_v == false:
-		#self.rotation_degrees += 180
-		#$FishSprite.flip_v = true
-		#speed = speed * 1.5
-		#sound_list.pick_random().play()
-	#elif zone.has_point(get_local_mouse_position()) == true and $FishSprite.flip_v == true:
-		#self.rotation_degrees += 180
-		#$FishSprite.flip_v = false
-		#speed = speed * 1.5
-		#sound_list.pick_random().play()
