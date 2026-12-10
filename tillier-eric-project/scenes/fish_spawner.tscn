@@ -1,3 +1,17 @@
 [gd_scene format=3 uid="uid://pvnh1iy24r32"]
 
-[node name="Node2D" type="Node2D" unique_id=1306390797]
+[ext_resource type="Texture2D" uid="uid://c4tgbic2j4yrg" path="res://assets/background/spawning_zone.jpg" id="1_mwyhs"]
+
+[node name="FishSpawner" type="Node2D" unique_id=1306390797]
+
+[node name="SpawnerLeftZone" type="Sprite2D" parent="." unique_id=339227892]
+position = Vector2(-100, 540)
+texture = ExtResource("1_mwyhs")
+
+[node name="SpawnerLeftPoint" type="Marker2D" parent="SpawnerLeftZone" unique_id=1238578497]
+
+[node name="SpawnerRigthZone" type="Sprite2D" parent="." unique_id=453722649]
+position = Vector2(2020, 540)
+texture = ExtResource("1_mwyhs")
+
+[node name="SpawnerRigth" type="Marker2D" parent="SpawnerRigthZone" unique_id=1848691894]
