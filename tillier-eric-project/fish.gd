@@ -9,6 +9,7 @@ var fish_speed: float = randf_range(50.0, 400.0)
 func _ready() -> void:
 	_scale_fish()
 	_orient_fish()
+	_debug_fish()
 	pass
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -34,5 +35,14 @@ func _scale_fish () -> void:
 	var _fish_scale: float = randf_range(0.5,2.0) ## Random scale. 
 	$FishTexture.scale = Vector2.ONE * _fish_scale
 
+## Debug fish.
 func _debug_fish () -> void: 
-	pass
+	## Dictionary of the fish stats.
+	var _fish_stats  := {
+		"ID": self.get_instance_id(),
+		"Position": self.position, 
+		"Scale":  $FishTexture.scale,
+		"Orientation": self.rotation_degrees,
+		"Speed": fish_speed, 
+		} 
+	print(_fish_stats)
