@@ -16,3 +16,7 @@ func _ready() -> void:
 func _process(_delta: float) -> void:
 	_move_fish(speed,_delta)
 	pass
+
+
+func _flee_player() -> void:
+	pass
