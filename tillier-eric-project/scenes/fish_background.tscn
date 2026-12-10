@@ -15,12 +15,15 @@ sound_list = [NodePath("FishAudioFemale"), NodePath("FishAudioMale"), NodePath("
 
 [node name="FishAudioFemale" type="AudioStreamPlayer2D" parent="." unique_id=2046284388]
 stream = ExtResource("2_ynpk6")
+attenuation = 4.1410527
 
 [node name="FishAudioMale" type="AudioStreamPlayer2D" parent="." unique_id=1974885605]
 stream = ExtResource("3_y64vm")
+attenuation = 4.1410527
 
 [node name="FishAudioLaugh" type="AudioStreamPlayer2D" parent="." unique_id=259222458]
 stream = ExtResource("4_ql16p")
+attenuation = 4.1410527
 
 [node name="FishSprite" type="Sprite2D" parent="." unique_id=1680499473]
 texture = ExtResource("1_n6yr6")
