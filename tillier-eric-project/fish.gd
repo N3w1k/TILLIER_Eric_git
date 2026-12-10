@@ -33,3 +33,6 @@ func _orient_fish () -> void:
 func _scale_fish () -> void:
 	var _fish_scale: float = randf_range(0.5,2.0) ## Random scale. 
 	$FishTexture.scale = Vector2.ONE * _fish_scale
+
+func _debug_fish () -> void: 
+	pass
