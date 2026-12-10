@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://cb4pso07s2swy"]
+
+[ext_resource type="Script" uid="uid://d2rj03fi53gwq" path="res://fish.gd" id="1_n6yr6"]
+[ext_resource type="Texture2D" uid="uid://cdw4i874h63h" path="res://assets/fish/fish_blue.png" id="2_8g0i4"]
+[ext_resource type="Texture2D" uid="uid://dw5enqsw6klvt" path="res://assets/fish/fish_blue_outline.png" id="2_bvcvt"]
+[ext_resource type="Texture2D" uid="uid://ckgl2blpa436n" path="res://assets/fish/fish_brown_outline.png" id="3_x24sl"]
+[ext_resource type="Texture2D" uid="uid://bo4681k4rw2ou" path="res://assets/fish/fish_green_outline.png" id="4_f1s4w"]
+[ext_resource type="Texture2D" uid="uid://dsuspu7celksh" path="res://assets/fish/fish_orange_outline.png" id="5_3ig6q"]
+[ext_resource type="Texture2D" uid="uid://bgbj4s52sksyh" path="res://assets/fish/fish_pink_outline.png" id="6_8hrfi"]
+[ext_resource type="Texture2D" uid="uid://bo315dse61ba" path="res://assets/fish/fish_red_outline.png" id="7_ex20v"]
+
+[node name="Fish" type="Node2D" unique_id=134401352]
+script = ExtResource("1_n6yr6")
+fish_texture = Array[Texture2D]([ExtResource("2_bvcvt"), ExtResource("3_x24sl"), ExtResource("4_f1s4w"), ExtResource("5_3ig6q"), ExtResource("6_8hrfi"), ExtResource("7_ex20v")])
+
+[node name="FishTexture" type="Sprite2D" parent="." unique_id=131300015]
+texture = ExtResource("2_8g0i4")

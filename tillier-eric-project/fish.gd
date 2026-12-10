@@ -7,10 +7,7 @@ var fish_speed: float
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-<<<<<<< HEAD
 	_texture_fish()
-=======
->>>>>>> parent of df6101f ([Update Fish.gd] Coding func _texture_fish)
 	_scale_fish()
 	_orient_fish()
 	_debug_fish()
@@ -36,7 +33,6 @@ func _orient_fish () -> void:
 
 ## Give a random scale to the fish. 
 func _scale_fish () -> void:
-<<<<<<< HEAD
 	var _fish_scale: float = randf_range(0.5,1.5) ## Random scale. 
 	scale = Vector2.ONE * _fish_scale
 
@@ -44,19 +40,13 @@ func _scale_fish () -> void:
 func _texture_fish () -> void: 
 	var fish_texture: Array [Texture] = [preload("uid://ckgl2blpa436n")]
 	fish_texture.pick_random()
-=======
-	var _fish_scale: float = randf_range(0.5,2.0) ## Random scale. 
-	$FishTexture.scale = Vector2.ONE * _fish_scale
-
-## Add a random texture to the fish. 
-func _texture_fish () -> void: 
->>>>>>> parent of df6101f ([Update Fish.gd] Coding func _texture_fish)
 	pass
 
 ## Debug fish.
 func _debug_fish () -> void: 
 	## Dictionary of the fish stats.
 	var _fish_stats  := {
+		"Texture": $FishTexture.texture,
 		"ID": self.get_instance_id(),
 		"Position": self.position, 
 		"Scale":  $FishTexture.scale,
