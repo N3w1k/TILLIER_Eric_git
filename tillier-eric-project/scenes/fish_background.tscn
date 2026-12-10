@@ -2,12 +2,25 @@
 
 [ext_resource type="Texture2D" uid="uid://bqie2b0vnxpxs" path="res://assets/fish/fish_orange.png" id="1_n6yr6"]
 [ext_resource type="Script" uid="uid://ctwbmcl062nfo" path="res://scripts/background_fish.gd" id="1_ql16p"]
+[ext_resource type="AudioStream" uid="uid://bvpgi6sq3djik" path="res://assets/sound/fish_backgound_sound_female.wav" id="2_ynpk6"]
+[ext_resource type="AudioStream" uid="uid://dvml14tudmd5p" path="res://assets/sound/fish_backgound_sound_male.wav" id="3_y64vm"]
+[ext_resource type="AudioStream" uid="uid://b0h4eqv705chj" path="res://assets/sound/fish_backgound_sound_laugh.wav" id="4_ql16p"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_tgpmw"]
 radius = 58.00862
 
-[node name="FishBackground" type="Area2D" unique_id=1670019052]
+[node name="FishBackground" type="Area2D" unique_id=1670019052 node_paths=PackedStringArray("sound_list")]
 script = ExtResource("1_ql16p")
+sound_list = [NodePath("FishAudioFemale"), NodePath("FishAudioMale"), NodePath("FishAudioLaugh")]
+
+[node name="FishAudioFemale" type="AudioStreamPlayer2D" parent="." unique_id=2046284388]
+stream = ExtResource("2_ynpk6")
+
+[node name="FishAudioMale" type="AudioStreamPlayer2D" parent="." unique_id=1974885605]
+stream = ExtResource("3_y64vm")
+
+[node name="FishAudioLaugh" type="AudioStreamPlayer2D" parent="." unique_id=259222458]
+stream = ExtResource("4_ql16p")
 
 [node name="FishSprite" type="Sprite2D" parent="." unique_id=1680499473]
 texture = ExtResource("1_n6yr6")
