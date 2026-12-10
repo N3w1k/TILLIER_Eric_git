@@ -15,7 +15,7 @@ func _process(_delta: float) -> void:
 	_move_fish(speed,_delta)
 	_flee_player()
 
-
+## Used to make fishes flee the mouse cursor.
 func _flee_player() -> void:
 	var shape = $CollisionShape2D.get_shape()
 	var zone : Rect2 = shape.get_rect()
