@@ -2,6 +2,7 @@ class_name BackgroundFish
 extends Fish
 
 var speed: float = randf_range(50.0, 600.0) 
+var fled: bool = false
 @export var sound_list: Array[AudioStreamPlayer2D]
 
 func _ready() -> void:
@@ -15,15 +16,18 @@ func _process(_delta: float) -> void:
 	_move_fish(speed,_delta)
 	_flee_player()
 
+
 ## Used to make fishes flee the mouse cursor.
-func _flee_player() -> void:
+func _flee_player() -> bool:
 	var shape = $CollisionShape2D.get_shape()
 	var zone : Rect2 = shape.get_rect()
-	if zone.has_point(get_local_mouse_position()) == true:
+	if zone.has_point(get_local_mouse_position()) == true and fled == false:
 		self.rotation_degrees += 180
-		speed = speed * 1.5
+		speed = speed * 1.5 
 		sound_list.pick_random().play()
 		if  $FishSprite.flip_v == true:
 			$FishSprite.flip_v = false
 		else:
 			$FishSprite.flip_v = true
+		fled = true
+	return fled

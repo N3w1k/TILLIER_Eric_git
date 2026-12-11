@@ -4,6 +4,7 @@ extends Node2D
 func _ready() -> void:
 	_casting_introduction() 
 
+
 ## This function casting the introduction. 
 func _casting_introduction() -> void:
 	#region Local variables

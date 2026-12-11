@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://c6o8q51v43xlw"]
 
+[ext_resource type="PackedScene" uid="uid://m05p7owdegcq" path="res://scenes/main_background.tscn" id="1_o5qli"]
+
 [node name="Control" type="Control" unique_id=921373542]
 layout_mode = 3
 anchors_preset = 15
@@ -8,18 +10,4 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Label" type="Label" parent="." unique_id=1388655000]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.5
-anchor_top = 0.559
-anchor_right = 0.5
-anchor_bottom = 0.559
-offset_left = -121.0
-offset_top = -51.72003
-offset_right = 116.0
-offset_bottom = 75.27997
-text = "Main scene
-"
-horizontal_alignment = 1
-vertical_alignment = 1
+[node name="MainBackground" parent="." unique_id=1614635249 instance=ExtResource("1_o5qli")]

@@ -16,33 +16,34 @@ func _ready() -> void:
 	_debug_fish()
 	pass
 
+
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
 	_move_fish(fish_speed, _delta)
+
 
 ## Move the fish in his looking direction. 
 func _move_fish(speed: float, delta: float) -> void:
 	self.position += transform.x * speed * delta
 
+
 ## Orient the fish in a random looking direction depending on his position. 
 func _orient_fish () -> void:
 	var screen: Rect2 = get_viewport_rect() ## Screen size.
-	print(screen)
-	var angle : float = randf_range(-45.0, 45.0) ## Random angle in degree.
+	var angle : float = randf_range(-10.0, 10.0) ## Random angle in degree.
 	if self.global_position.x < screen.position.x:
 		self.rotation_degrees = angle
-		print("Rigth")
 	else:
 		self.rotation_degrees = angle + 180.0
 		$FishSprite.flip_v = true
-		print("Left")
-	print(self.position)
+
 
 ## Give a random scale to the fish. 
 func _scale_fish () -> void:
 	var fish_scale: float = randf_range(0.5,1.5) ## Random scale. 
 	$FishSprite.scale = Vector2.ONE * fish_scale
 	$CollisionShape2D.scale  = Vector2.ONE * fish_scale
+
 
 ## Add a random texture to the fish. 
 func _texture_fish () -> void: 
