@@ -1,3 +1,33 @@
 [gd_scene format=3 uid="uid://wknrfihwdoir"]
 
+[ext_resource type="Texture2D" uid="uid://cgg4alpeb5ccq" path="res://assets/background/death_axial_zone.jpg" id="1_1cnj3"]
+[ext_resource type="Texture2D" uid="uid://djfvqthvn8oqg" path="res://assets/background/death_lateral_zone.jpg" id="2_x8vhk"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tgpmw"]
+size = Vector2(2221, 101)
+
 [node name="FishDeathzone" type="Node2D" unique_id=48906897]
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1440731256]
+position = Vector2(960, -200)
+
+[node name="DeathZoneUp" type="Sprite2D" parent="Area2D" unique_id=1454238560]
+scale = Vector2(1.1599988, 1)
+texture = ExtResource("1_1cnj3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=639753948]
+position = Vector2(-0.5, -0.5)
+shape = SubResource("RectangleShape2D_tgpmw")
+
+[node name="DeathZoneDown" type="Sprite2D" parent="." unique_id=843270856]
+position = Vector2(960, 1280)
+scale = Vector2(1.16, 1)
+texture = ExtResource("1_1cnj3")
+
+[node name="DeathZoneLeft" type="Sprite2D" parent="." unique_id=1555530096]
+position = Vector2(-200, 540)
+texture = ExtResource("2_x8vhk")
+
+[node name="DeathZoneRight" type="Sprite2D" parent="." unique_id=1569804142]
+position = Vector2(2120, 540)
+texture = ExtResource("2_x8vhk")

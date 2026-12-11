@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://dtl0gh5d1djrk" path="res://scripts/main_background.gd" id="1_46k5n"]
 [ext_resource type="AudioStream" uid="uid://dbctbl1ahn8sy" path="res://assets/music/main_background_music.mp3" id="1_dsutm"]
 [ext_resource type="PackedScene" uid="uid://cb4pso07s2swy" path="res://scenes/fish_background.tscn" id="3_tvtxm"]
+[ext_resource type="PackedScene" uid="uid://wknrfihwdoir" path="res://scenes/fish_deathzone.tscn" id="6_pstba"]
 [ext_resource type="PackedScene" uid="uid://pvnh1iy24r32" path="res://scenes/fish_spawner.tscn" id="10_pb8wb"]
 
 [node name="MainBackground" type="Node2D" unique_id=1614635249]
@@ -11,6 +12,7 @@ script = ExtResource("1_46k5n")
 
 [node name="MainBackgroundMusic" type="AudioStreamPlayer2D" parent="." unique_id=648240412]
 stream = ExtResource("1_dsutm")
+autoplay = true
 parameters/looping = true
 
 [node name="Background" type="Sprite2D" parent="." unique_id=1311427835]
@@ -19,3 +21,5 @@ texture = ExtResource("1_25qou")
 
 [node name="FishSpawner" parent="." unique_id=1306390797 instance=ExtResource("10_pb8wb")]
 fish_to_spawn = ExtResource("3_tvtxm")
+
+[node name="FishDeathzone" parent="." unique_id=48906897 instance=ExtResource("6_pstba")]
