@@ -27,12 +27,16 @@ func _move_fish(speed: float, delta: float) -> void:
 ## Orient the fish in a random looking direction depending on his position. 
 func _orient_fish () -> void:
 	var screen: Rect2 = get_viewport_rect() ## Screen size.
+	print(screen)
 	var angle : float = randf_range(-45.0, 45.0) ## Random angle in degree.
-	if self.position.x < screen.position.x:
+	if self.global_position.x < screen.position.x:
 		self.rotation_degrees = angle
+		print("Rigth")
 	else:
 		self.rotation_degrees = angle + 180.0
 		$FishSprite.flip_v = true
+		print("Left")
+	print(self.position)
 
 ## Give a random scale to the fish. 
 func _scale_fish () -> void:
@@ -53,6 +57,7 @@ func _debug_fish () -> void:
 		"Texture": $FishSprite.texture,
 		"ID": self.get_instance_id(),
 		"Position": self.position, 
+		"Global Position": self.global_position,
 		"Scale":  $FishSprite.scale,
 		"Orientation": self.rotation_degrees,
 		"Speed": fish_speed, 

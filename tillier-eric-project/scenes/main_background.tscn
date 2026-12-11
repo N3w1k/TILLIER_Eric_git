@@ -11,11 +11,9 @@
 stream = ExtResource("1_dsutm")
 
 [node name="Background" type="Sprite2D" parent="." unique_id=1311427835]
+visible = false
 position = Vector2(960, 540)
 texture = ExtResource("1_25qou")
 
 [node name="FishSpawner" parent="." unique_id=1306390797 instance=ExtResource("10_pb8wb")]
 fish_to_spawn = ExtResource("3_tvtxm")
-
-[node name="Fish" parent="." unique_id=134401352 instance=ExtResource("3_tvtxm")]
-position = Vector2(235, 584)
