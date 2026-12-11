@@ -11,7 +11,6 @@
 stream = ExtResource("1_dsutm")
 
 [node name="Background" type="Sprite2D" parent="." unique_id=1311427835]
-visible = false
 position = Vector2(960, 540)
 texture = ExtResource("1_25qou")
 

@@ -17,7 +17,7 @@ radius = 58.00862
 [node name="FishBackground" type="Area2D" unique_id=1670019052 node_paths=PackedStringArray("sound_list")]
 script = ExtResource("1_ql16p")
 sound_list = [NodePath("FishAudioFemale"), NodePath("FishAudioMale"), NodePath("FishAudioLaugh")]
-fish_texture = Array[Texture]([ExtResource("2_ugw0q"), ExtResource("3_nqae4"), ExtResource("4_lmw8y"), ExtResource("5_ms5ke"), ExtResource("6_kj8a0"), null])
+fish_texture = Array[Texture]([ExtResource("2_ugw0q"), ExtResource("3_nqae4"), ExtResource("4_lmw8y"), ExtResource("5_ms5ke"), ExtResource("6_kj8a0")])
 
 [node name="FishAudioFemale" type="AudioStreamPlayer2D" parent="." unique_id=2046284388]
 stream = ExtResource("2_ynpk6")

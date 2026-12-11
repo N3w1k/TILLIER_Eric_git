@@ -11,6 +11,8 @@ wait_time = 2.0
 autostart = true
 
 [node name="SpawnerRigthTimer" type="Timer" parent="." unique_id=115638344]
+wait_time = 2.0
+autostart = true
 
 [node name="SpawnerLeftZone" type="Sprite2D" parent="." unique_id=339227892]
 position = Vector2(-100, 540)
@@ -23,7 +25,8 @@ position = Vector2(-100, 540)
 position = Vector2(2020, 540)
 texture = ExtResource("1_mwyhs")
 
-[node name="SpawnerRigth" type="Marker2D" parent="." unique_id=1848691894]
+[node name="SpawnerRigthPoint" type="Marker2D" parent="." unique_id=1848691894]
 position = Vector2(2020, 540)
 
 [connection signal="timeout" from="SpawnerLeftTimer" to="." method="_on_spawner_left_timer_timeout"]
+[connection signal="timeout" from="SpawnerRigthTimer" to="." method="_on_spawner_rigth_timer_timeout"]
