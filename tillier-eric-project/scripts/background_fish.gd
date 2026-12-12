@@ -9,8 +9,6 @@ func _ready() -> void:
 	_texture_fish()
 	_scale_fish()
 	_orient_fish()
-	_kill_fish()
-
 
 func _process(_delta: float) -> void:
 	_move_fish(speed,_delta)

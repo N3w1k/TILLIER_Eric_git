@@ -1,5 +1,5 @@
 class_name Fish
-extends Area2D
+extends Node2D
 ## Used for the spawning of fishes.
 
 ## List of fishes texture.
@@ -49,8 +49,8 @@ func _texture_fish() -> void:
 	pass
 
 
-func _kill_fish() -> void:
-	
+func kill_fish() -> void:
+	queue_free()
 	pass
 
 
