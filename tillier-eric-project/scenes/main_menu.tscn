@@ -1,9 +1,62 @@
 [gd_scene format=3 uid="uid://dv86aemlcp5im"]
 
-[node name="Control" type="Control" unique_id=1416193404]
+[ext_resource type="Texture2D" uid="uid://jmiu5uyg1vdr" path="res://assets/background/game_name.png" id="1_l6cm7"]
+[ext_resource type="FontFile" uid="uid://c8qfbipcr40ng" path="res://assets/font/barlow_black.ttf" id="2_ekxnf"]
+
+[node name="MainMenu" type="Control" unique_id=1416193404]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+
+[node name="GameName" type="Sprite2D" parent="." unique_id=868848217]
+position = Vector2(960, 200)
+texture = ExtResource("1_l6cm7")
+
+[node name="NewGame" type="Button" parent="." unique_id=1770838021]
+layout_mode = 0
+offset_left = 821.0
+offset_top = 302.0
+offset_right = 1100.0
+offset_bottom = 364.0
+theme_override_fonts/font = ExtResource("2_ekxnf")
+theme_override_font_sizes/font_size = 30
+text = "New Game
+"
+
+[node name="Scores" type="Button" parent="." unique_id=1556289354]
+layout_mode = 0
+offset_left = 821.0
+offset_top = 400.0
+offset_right = 1100.0
+offset_bottom = 462.0
+theme_override_fonts/font = ExtResource("2_ekxnf")
+theme_override_font_sizes/font_size = 30
+text = "Scores
+
+"
+
+[node name="Settings" type="Button" parent="." unique_id=1299153460]
+layout_mode = 0
+offset_left = 821.0
+offset_top = 500.0
+offset_right = 1100.0
+offset_bottom = 562.0
+theme_override_fonts/font = ExtResource("2_ekxnf")
+theme_override_font_sizes/font_size = 30
+text = "Settings
+
+"
+
+[node name="Credits" type="Button" parent="." unique_id=248868171]
+layout_mode = 0
+offset_left = 821.0
+offset_top = 600.0
+offset_right = 1100.0
+offset_bottom = 662.0
+theme_override_fonts/font = ExtResource("2_ekxnf")
+theme_override_font_sizes/font_size = 30
+text = "Credits
+"

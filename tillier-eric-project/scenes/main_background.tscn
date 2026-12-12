@@ -5,6 +5,7 @@
 [ext_resource type="AudioStream" uid="uid://dbctbl1ahn8sy" path="res://assets/music/main_background_music.mp3" id="1_dsutm"]
 [ext_resource type="PackedScene" uid="uid://cb4pso07s2swy" path="res://scenes/fish_background.tscn" id="3_tvtxm"]
 [ext_resource type="PackedScene" uid="uid://wknrfihwdoir" path="res://scenes/fish_deathzone.tscn" id="6_pstba"]
+[ext_resource type="PackedScene" uid="uid://dv86aemlcp5im" path="res://scenes/main_menu.tscn" id="7_cy2n4"]
 [ext_resource type="PackedScene" uid="uid://pvnh1iy24r32" path="res://scenes/fish_spawner.tscn" id="10_pb8wb"]
 
 [node name="MainBackground" type="Node2D" unique_id=1614635249]
@@ -23,4 +24,5 @@ texture = ExtResource("1_25qou")
 fish_to_spawn = ExtResource("3_tvtxm")
 
 [node name="FishDeathzone" parent="." unique_id=48906897 instance=ExtResource("6_pstba")]
-visibility_layer = 1023
+
+[node name="Control" parent="." unique_id=1416193404 instance=ExtResource("7_cy2n4")]
