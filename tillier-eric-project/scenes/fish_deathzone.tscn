@@ -1,33 +1,58 @@
 [gd_scene format=3 uid="uid://wknrfihwdoir"]
 
 [ext_resource type="Texture2D" uid="uid://cgg4alpeb5ccq" path="res://assets/background/death_axial_zone.jpg" id="1_1cnj3"]
+[ext_resource type="Script" uid="uid://clc3wkbnp2tq8" path="res://scenes/fish_deathzone.gd" id="1_x8vhk"]
 [ext_resource type="Texture2D" uid="uid://djfvqthvn8oqg" path="res://assets/background/death_lateral_zone.jpg" id="2_x8vhk"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_tgpmw"]
-size = Vector2(2221, 101)
+size = Vector2(2225.5, 100)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ly45g"]
+size = Vector2(100, 1580)
 
 [node name="FishDeathzone" type="Node2D" unique_id=48906897]
+script = ExtResource("1_x8vhk")
 
-[node name="Area2D" type="Area2D" parent="." unique_id=1440731256]
+[node name="UpDeathZone" type="Area2D" parent="." unique_id=1440731256]
 position = Vector2(960, -200)
 
-[node name="DeathZoneUp" type="Sprite2D" parent="Area2D" unique_id=1454238560]
+[node name="Sprite" type="Sprite2D" parent="UpDeathZone" unique_id=1454238560]
 scale = Vector2(1.1599988, 1)
 texture = ExtResource("1_1cnj3")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=639753948]
-position = Vector2(-0.5, -0.5)
+[node name="Collision" type="CollisionShape2D" parent="UpDeathZone" unique_id=639753948]
 shape = SubResource("RectangleShape2D_tgpmw")
 
-[node name="DeathZoneDown" type="Sprite2D" parent="." unique_id=843270856]
+[node name="DownDeathZone" type="Area2D" parent="." unique_id=725613123]
 position = Vector2(960, 1280)
-scale = Vector2(1.16, 1)
+
+[node name="Sprite" type="Sprite2D" parent="DownDeathZone" unique_id=2059298154]
+scale = Vector2(1.1599988, 1)
 texture = ExtResource("1_1cnj3")
 
-[node name="DeathZoneLeft" type="Sprite2D" parent="." unique_id=1555530096]
-position = Vector2(-200, 540)
+[node name="Collision" type="CollisionShape2D" parent="DownDeathZone" unique_id=316768109]
+position = Vector2(-0.25, 0)
+shape = SubResource("RectangleShape2D_tgpmw")
+
+[node name="LeftDeathZone" type="Area2D" parent="." unique_id=1667025997]
+position = Vector2(-207, 540)
+
+[node name="Sprite" type="Sprite2D" parent="LeftDeathZone" unique_id=1555530096]
 texture = ExtResource("2_x8vhk")
 
-[node name="DeathZoneRight" type="Sprite2D" parent="." unique_id=1569804142]
-position = Vector2(2120, 540)
+[node name="Collision" type="CollisionShape2D" parent="LeftDeathZone" unique_id=1452089165]
+shape = SubResource("RectangleShape2D_ly45g")
+
+[node name="RightDeathZone" type="Area2D" parent="." unique_id=518729637]
+position = Vector2(2127, 540)
+
+[node name="Sprite" type="Sprite2D" parent="RightDeathZone" unique_id=1857749314]
 texture = ExtResource("2_x8vhk")
+
+[node name="Collision" type="CollisionShape2D" parent="RightDeathZone" unique_id=1049118472]
+shape = SubResource("RectangleShape2D_ly45g")
+
+[connection signal="area_entered" from="UpDeathZone" to="." method="_on_up_death_zone_area_entered"]
+[connection signal="area_entered" from="DownDeathZone" to="." method="_on_down_death_zone_area_entered"]
+[connection signal="area_entered" from="LeftDeathZone" to="." method="_on_left_death_zone_area_entered"]
+[connection signal="area_entered" from="RightDeathZone" to="." method="_on_right_death_zone_area_entered"]
