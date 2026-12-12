@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://pvnh1iy24r32"]
 
 [ext_resource type="Texture2D" uid="uid://c4tgbic2j4yrg" path="res://assets/background/spawning_zone.jpg" id="1_mwyhs"]
-[ext_resource type="Script" uid="uid://bru2rt5gemmxb" path="res://scripts/fish_spawner.gd" id="2_sydb0"]
+[ext_resource type="Script" uid="uid://bru2rt5gemmxb" path="res://scripts/main/background_fish_spawner.gd" id="2_sydb0"]
 
 [node name="FishSpawner" type="Node2D" unique_id=1306390797]
 script = ExtResource("2_sydb0")

@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://wknrfihwdoir"]
 
 [ext_resource type="Texture2D" uid="uid://cgg4alpeb5ccq" path="res://assets/background/death_axial_zone.jpg" id="1_1cnj3"]
-[ext_resource type="Script" uid="uid://clc3wkbnp2tq8" path="res://scripts/fish_deathzone.gd" id="1_x8vhk"]
+[ext_resource type="Script" uid="uid://clc3wkbnp2tq8" path="res://scripts/game/fish_deathzone.gd" id="1_x8vhk"]
 [ext_resource type="Texture2D" uid="uid://djfvqthvn8oqg" path="res://assets/background/death_lateral_zone.jpg" id="2_x8vhk"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_tgpmw"]

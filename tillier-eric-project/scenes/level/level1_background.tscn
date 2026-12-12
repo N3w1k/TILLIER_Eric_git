@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://csssknfkpwgy4"]
+
+[ext_resource type="Script" uid="uid://b7lr8mn05w50u" path="res://scripts/level/level1_background.gd" id="1_efahj"]
+[ext_resource type="AudioStream" uid="uid://dbctbl1ahn8sy" path="res://assets/music/main_background_music.mp3" id="2_d4fdp"]
+[ext_resource type="Texture2D" uid="uid://b0qtfo17508vx" path="res://assets/background/level1_background.jpg" id="3_lp866"]
+[ext_resource type="PackedScene" uid="uid://pvnh1iy24r32" path="res://scenes/game/fish_spawner.tscn" id="4_otcpv"]
+[ext_resource type="Script" uid="uid://boe82sotqknbg" path="res://scripts/level/level_fish_spawner.gd" id="5_efahj"]
+[ext_resource type="PackedScene" uid="uid://wknrfihwdoir" path="res://scenes/game/fish_deathzone.tscn" id="6_rrjv7"]
+[ext_resource type="PackedScene" uid="uid://dv86aemlcp5im" path="res://scenes/main/main_menu.tscn" id="7_r5pck"]
+[ext_resource type="PackedScene" uid="uid://vhbtrw3qve0" path="res://scenes/level/fish_level.tscn" id="8_x5do8"]
+
+[node name="Level1Background" type="Node2D" unique_id=1614635249]
+script = ExtResource("1_efahj")
+
+[node name="Level1BackgroundMusic" type="AudioStreamPlayer2D" parent="." unique_id=648240412]
+stream = ExtResource("2_d4fdp")
+autoplay = true
+parameters/looping = true
+
+[node name="Background" type="Sprite2D" parent="." unique_id=1311427835]
+position = Vector2(960, 540)
+texture = ExtResource("3_lp866")
+
+[node name="FishSpawner" parent="." unique_id=1306390797 instance=ExtResource("4_otcpv")]
+script = ExtResource("5_efahj")
+fish_to_spawn = ExtResource("8_x5do8")
+
+[node name="FishDeathzone" parent="." unique_id=48906897 instance=ExtResource("6_rrjv7")]
+
+[node name="Control" parent="." unique_id=1416193404 instance=ExtResource("7_r5pck")]
+visible = false
+
+[node name="FishLevel" parent="." unique_id=1670019052 instance=ExtResource("8_x5do8")]
+position = Vector2(1678, 312)

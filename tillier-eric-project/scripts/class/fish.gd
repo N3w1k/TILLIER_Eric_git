@@ -1,5 +1,5 @@
 class_name Fish
-extends Area2D
+extends Node2D
 ## Used for the spawning of fishes.
 
 ## List of fishes texture.

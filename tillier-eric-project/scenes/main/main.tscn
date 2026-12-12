@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://c6o8q51v43xlw"]
 
-[ext_resource type="PackedScene" uid="uid://m05p7owdegcq" path="res://scenes/main_background.tscn" id="1_o5qli"]
+[ext_resource type="PackedScene" uid="uid://m05p7owdegcq" path="res://scenes/main/main_background.tscn" id="1_o5qli"]
 
-[node name="Control" type="Control" unique_id=921373542]
+[node name="Main" type="Control" unique_id=921373542]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0

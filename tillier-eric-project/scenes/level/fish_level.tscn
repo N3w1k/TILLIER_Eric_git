@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://vhbtrw3qve0"]
+
+[ext_resource type="Script" uid="uid://dp1soa8nn456n" path="res://scripts/class/level_fish.gd" id="1_qmdcu"]
+[ext_resource type="AudioStream" uid="uid://bvpgi6sq3djik" path="res://assets/sound/fish_backgound_sound_female.wav" id="7_fyy6e"]
+[ext_resource type="AudioStream" uid="uid://dvml14tudmd5p" path="res://assets/sound/fish_backgound_sound_male.wav" id="8_60tao"]
+[ext_resource type="AudioStream" uid="uid://b0h4eqv705chj" path="res://assets/sound/fish_backgound_sound_laugh.wav" id="9_1b33o"]
+[ext_resource type="Texture2D" uid="uid://bqie2b0vnxpxs" path="res://assets/fish/fish_orange.png" id="10_3abc0"]
+[ext_resource type="FontFile" uid="uid://c8qfbipcr40ng" path="res://assets/font/barlow_black.ttf" id="11_lbqlm"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_tgpmw"]
+radius = 58.00862
+
+[node name="FishLevel" type="Area2D" unique_id=1670019052]
+script = ExtResource("1_qmdcu")
+
+[node name="FishAudioFemale" type="AudioStreamPlayer2D" parent="." unique_id=2046284388]
+stream = ExtResource("7_fyy6e")
+attenuation = 4.1410527
+
+[node name="FishAudioMale" type="AudioStreamPlayer2D" parent="." unique_id=1974885605]
+stream = ExtResource("8_60tao")
+attenuation = 4.1410527
+
+[node name="FishAudioLaugh" type="AudioStreamPlayer2D" parent="." unique_id=259222458]
+stream = ExtResource("9_1b33o")
+attenuation = 4.1410527
+
+[node name="FishSprite" type="Sprite2D" parent="." unique_id=1680499473]
+texture = ExtResource("10_3abc0")
+
+[node name="Label" type="Label" parent="." unique_id=985089131]
+offset_left = -30.0
+offset_top = -18.0
+offset_right = 30.0
+offset_bottom = 18.0
+theme_override_fonts/font = ExtResource("11_lbqlm")
+theme_override_font_sizes/font_size = 30
+text = "10"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=851741646]
+shape = SubResource("CircleShape2D_tgpmw")
