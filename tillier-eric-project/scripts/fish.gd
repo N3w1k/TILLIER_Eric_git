@@ -1,5 +1,5 @@
 class_name Fish
-extends Node2D
+extends Area2D
 ## Used for the spawning of fishes.
 
 ## List of fishes texture.
@@ -13,11 +13,13 @@ func _ready() -> void:
 	_texture_fish()
 	_scale_fish()
 	_orient_fish()
+	_debug_fish()
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
 	_move_fish(fish_speed, _delta)
+
 
 
 ## Move the fish in his looking direction. 
@@ -49,9 +51,9 @@ func _texture_fish() -> void:
 	pass
 
 
-func kill_fish() -> void:
-	queue_free()
-	pass
+func kill_fish(fishID: int) -> void:
+	if get_instance_id() == fishID:
+		queue_free()
 
 
 ## Debug fish.

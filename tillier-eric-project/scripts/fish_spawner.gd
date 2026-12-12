@@ -10,6 +10,8 @@ extends Node2D
 var left_spawn = false
 var rigth_spawn = false
 
+signal fish_created (new_fish: BackgroundFish)
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	pass # Replace with function body.
@@ -32,7 +34,8 @@ func spawn_fish(fish_to_spawn: PackedScene, left_spawn: bool, right_spawn: bool)
 		spawner_rigth_point.position = Vector2(spawner_rigth_point.position.x, randf_range(200.0,800.0)) 
 		new_fish.position = spawner_rigth_point.position
 		add_child(new_fish)
-
+	fish_created.emit(new_fish)
+	print("Fish created")
 
 func _on_spawner_left_timer_timeout() -> void:
 	left_spawn = true 

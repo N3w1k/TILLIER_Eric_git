@@ -24,5 +24,3 @@ fish_to_spawn = ExtResource("3_tvtxm")
 
 [node name="FishDeathzone" parent="." unique_id=48906897 instance=ExtResource("6_pstba")]
 visibility_layer = 1023
-position = Vector2(481.99997, 379.99997)
-scale = Vector2(0.2, 0.2)

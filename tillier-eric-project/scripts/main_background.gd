@@ -4,9 +4,7 @@ extends Node2D
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	var fish_to_kill:= BackgroundFish
-	await get_tree().create_timer(5).timeout
-	$FishDeathzone.fish_entered_in_death_zone.connect(fish_to_kill.kill_fish)
+	connect_signal()
 	pass # Replace with function body.
 
 
@@ -15,6 +13,9 @@ func _process(_delta: float) -> void:
 	pass
 
 
-#func connect_signals(fish_to_kill: BackgroundFish) -> void:
-	#$FishDeathzone.fish_entered_in_death_zone.connect(fish_to_kill.kill_fish)
-	#pass
+func connect_signal() -> void:
+	$FishSpawner.fish_created.connect(Fish_to_kill)
+	pass
+
+func Fish_to_kill(dead_fish: Fish) -> void:
+	$FishDeathzone.fish_entered_in_death_zone.connect(dead_fish.kill_fish)
