@@ -13,6 +13,7 @@ script = ExtResource("1_k15ss")
 
 [node name="IntroductionMusic" type="AudioStreamPlayer2D" parent="." unique_id=402939837]
 stream = ExtResource("1_e7oap")
+autoplay = true
 
 [node name="GameName" type="Sprite2D" parent="." unique_id=91926659]
 position = Vector2(960, 540)
@@ -33,3 +34,10 @@ texture = ExtResource("3_e1131")
 [node name="BlackScreen" type="Sprite2D" parent="." unique_id=291092343]
 position = Vector2(960, 540)
 texture = ExtResource("2_k15ss")
+
+[node name="Timer" type="Timer" parent="." unique_id=1202159393]
+process_callback = 0
+wait_time = 2.0
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

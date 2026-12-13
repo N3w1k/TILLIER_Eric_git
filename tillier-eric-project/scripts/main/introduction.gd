@@ -1,31 +1,39 @@
 extends Node2D
-##The script is used for casting the introduction at the begining of the game.
+##Used for casting the introduction at the begining of the game.
+
+@onready var black_screen: Sprite2D = $BlackScreen
+@onready var project_name: Sprite2D = $ProjectName
+@onready var heaj_logo: Sprite2D = $HeajLogo
+@onready var studio_brand: Sprite2D = $StudioBrand
+
+var _background_list: Array[Sprite2D] = [
+	black_screen, 
+	project_name, 
+	heaj_logo, 
+	studio_brand,
+	]
 
 func _ready() -> void:
-	_casting_introduction() 
+	_debug()
+
 
 
 ## This function casting the introduction. 
-func _casting_introduction() -> void:
-	#region Local variables
-	var _introduction_music = $IntroductionMusic
-	var _break_time: float = 2.0 
-	var _casting_time: float = 5.0
-	var _next_scene: PackedScene = preload("uid://c6o8q51v43xlw")
-	var _casting_list: Array[Sprite2D] = [
-		$BlackScreen,
-		$ProjectName,
-		$HeajLogo,
-		$StudioBrand,
-	]
-	#endregion
+func _casting_introduction(backgrounds: Array[Sprite2D]) -> void:
+	remove_child(backgrounds.front())
+	backgrounds.pop_front()
+	if backgrounds.is_empty() == true:
+		get_tree().change_scene_to_packed(preload("uid://c6o8q51v43xlw"))
+	
 
-	await get_tree().create_timer(_break_time).timeout
-	_introduction_music.play()
-	await get_tree().create_timer(_break_time).timeout
+## This function is used to set time between each backgrounds.
+func _on_timer_timeout() -> void:
+	_casting_introduction(_background_list)
+	_debug()
+	pass # Replace with function body.
 
-	for sprite in range(_casting_list.size()):
-		remove_child(_casting_list[sprite])
-		await get_tree().create_timer(_casting_time).timeout
-	await get_tree().create_timer(_break_time).timeout
-	get_tree().change_scene_to_packed(_next_scene)
+
+func _debug() -> void:
+	print(_background_list)
+	print(_background_list.front())
+	print(_background_list.pop_front())

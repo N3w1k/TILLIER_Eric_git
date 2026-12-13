@@ -28,7 +28,6 @@ fish_to_spawn = ExtResource("8_x5do8")
 [node name="FishDeathzone" parent="." unique_id=48906897 instance=ExtResource("6_rrjv7")]
 
 [node name="Control" parent="." unique_id=1416193404 instance=ExtResource("7_r5pck")]
-visible = false
 
 [node name="FishLevel" parent="." unique_id=1670019052 instance=ExtResource("8_x5do8")]
 position = Vector2(1678, 312)
