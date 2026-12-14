@@ -23,7 +23,7 @@ func Fish_to_kill(dead_fish: Fish) -> void:
 	$FishDeathzone.fish_entered_in_death_zone.connect(dead_fish.kill_fish)
 
 func Update_score(new_fish: Fish) -> void:
-	new_fish.fish_killed.connect(new_fish.)
+	new_fish.fish_killed.connect($Hud.update_score)
 	
 
 
