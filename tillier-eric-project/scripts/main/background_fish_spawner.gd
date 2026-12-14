@@ -1,5 +1,8 @@
 extends Node2D
 
+
+
+
 @onready var spawner_left_timer: Timer = $SpawnerLeftTimer
 @onready var spawner_rigth_timer: Timer = $SpawnerRigthTimer
 @onready var spawner_left_point: Marker2D = $SpawnerLeftPoint
