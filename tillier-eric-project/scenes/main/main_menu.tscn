@@ -2,6 +2,8 @@
 
 [ext_resource type="Texture2D" uid="uid://jmiu5uyg1vdr" path="res://assets/background/game_name.png" id="1_l6cm7"]
 [ext_resource type="FontFile" uid="uid://c8qfbipcr40ng" path="res://assets/font/barlow_black.ttf" id="2_ekxnf"]
+[ext_resource type="Script" uid="uid://djgfvunrx0g3w" path="res://scenes/main/new_game.gd" id="3_w6ykx"]
+[ext_resource type="PackedScene" uid="uid://cn3dk6q3c3fiu" path="res://scenes/level/level1.tscn" id="4_hiibk"]
 
 [node name="MainMenu" type="Control" unique_id=1416193404]
 layout_mode = 3
@@ -25,6 +27,8 @@ theme_override_fonts/font = ExtResource("2_ekxnf")
 theme_override_font_sizes/font_size = 30
 text = "New Game
 "
+script = ExtResource("3_w6ykx")
+target_scene = ExtResource("4_hiibk")
 
 [node name="Scores" type="Button" parent="." unique_id=1556289354]
 layout_mode = 0

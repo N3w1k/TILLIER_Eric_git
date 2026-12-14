@@ -1,5 +1,6 @@
 extends Node2D
 
+@export var target_scene: PackedScene
 @export var play_time: float
 
 @onready var score_amount: Label = $ScoreAmount
@@ -16,7 +17,7 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	calculate_play_time(delta)
-	pass
+
 
 func update_score(fish_score: int) -> int:
 	global_score += fish_score
@@ -26,5 +27,9 @@ func update_score(fish_score: int) -> int:
 func calculate_play_time(delta: float) -> void:
 	play_time -= delta
 	$Timer.text = str("%d" %play_time)
-	if play_time == 0.0:
+	if play_time <= 0.0:
+		print("It's time")
+		get_tree().change_scene_to_file(target_scene)
+	else:
 		pass
+
