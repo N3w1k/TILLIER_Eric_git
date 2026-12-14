@@ -42,5 +42,3 @@ texture = ExtResource("10_3abc0")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=851741646]
 shape = SubResource("CircleShape2D_tgpmw")
-
-[node name="FishSkeletonSpawner" type="Marker2D" parent="." unique_id=617493534]

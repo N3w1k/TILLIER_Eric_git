@@ -11,6 +11,7 @@ enum FishType { RED, BLUE, GREEN, ORANGE, PINK, BROWN }
 var fish_hp: int = 10 * fish_scale
 var fish_score: int
 var skeleton_texture: Texture
+var is_dead: bool = false
 
 func _ready() -> void:
 	texture_fish()
@@ -21,18 +22,20 @@ func _process(_delta: float) -> void:
 	move_fish(fish_speed, _delta)
 	_take_damage(1)
 
-func _take_damage(damage: int) -> void:
+func _take_damage(damage: int) -> bool:
 	var _shape = $CollisionShape2D.get_shape()
 	var _zone : Rect2 = _shape.get_rect()
-	if Input.is_action_just_pressed("Hurt_fish") == true and _zone.has_point(get_local_mouse_position()) == true:
-		fish_hp -= damage
-		if fish_hp <= 0.0:
-			fish_killed.emit(fish_score)
-			print("Fish killed, score: ", fish_score)
-			$FishSprite.texture = skeleton_texture
-			orient_fish(-90.0)
-			fish_speed = fish_speed * fish_scale
-			
+	if is_dead == false:
+		if Input.is_action_just_pressed("Hurt_fish") == true and _zone.has_point(get_local_mouse_position()) == true:
+			fish_hp -= damage
+			if fish_hp <= 0.0:
+				fish_killed.emit(fish_score)
+				$FishSprite.texture = skeleton_texture
+				orient_fish(-90.0)
+				fish_speed = fish_speed * fish_scale
+				is_dead = true
+	return is_dead
+	
 func texture_fish() -> void:
 	match randi() % 6:
 		FishType.RED:

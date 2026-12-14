@@ -16,6 +16,5 @@ func _process(delta: float) -> void:
 
 func update_score(fish_score: int) -> int:
 	global_score += fish_score
-	print("Score: ", global_score)
 	$ScoreAmount.text = str(global_score)
 	return global_score
