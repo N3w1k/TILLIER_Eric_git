@@ -6,26 +6,18 @@
 [node name="FishSpawner" type="Node2D" unique_id=1306390797]
 script = ExtResource("2_sydb0")
 
-[node name="SpawnerLeftTimer" type="Timer" parent="." unique_id=1445840172]
-wait_time = 1.5
-autostart = true
-
-[node name="SpawnerRigthTimer" type="Timer" parent="." unique_id=115638344]
-autostart = true
-
 [node name="SpawnerLeftZone" type="Sprite2D" parent="." unique_id=339227892]
 position = Vector2(-100, 540)
 texture = ExtResource("1_mwyhs")
-
-[node name="SpawnerLeftPoint" type="Marker2D" parent="." unique_id=1238578497]
-position = Vector2(-100, 540)
 
 [node name="SpawnerRigthZone" type="Sprite2D" parent="." unique_id=453722649]
 position = Vector2(2020, 540)
 texture = ExtResource("1_mwyhs")
 
-[node name="SpawnerRigthPoint" type="Marker2D" parent="." unique_id=1848691894]
-position = Vector2(2020, 540)
+[node name="Timer" type="Timer" parent="." unique_id=608264818]
+wait_time = 0.5
+autostart = true
 
-[connection signal="timeout" from="SpawnerLeftTimer" to="." method="_on_spawner_left_timer_timeout"]
-[connection signal="timeout" from="SpawnerRigthTimer" to="." method="_on_spawner_rigth_timer_timeout"]
+[node name="SpawnerPoint" type="Marker2D" parent="." unique_id=102489648]
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
