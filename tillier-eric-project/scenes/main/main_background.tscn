@@ -21,8 +21,10 @@ position = Vector2(960, 540)
 texture = ExtResource("1_25qou")
 
 [node name="FishSpawner" parent="." unique_id=1306390797 instance=ExtResource("10_pb8wb")]
-fish_to_spawn = ExtResource("3_tvtxm")
+_fish_to_spawn = ExtResource("3_tvtxm")
 
 [node name="FishDeathzone" parent="." unique_id=48906897 instance=ExtResource("6_pstba")]
+position = Vector2(677, 311)
+scale = Vector2(0.3, 0.3)
 
 [node name="Control" parent="." unique_id=1416193404 instance=ExtResource("7_cy2n4")]
