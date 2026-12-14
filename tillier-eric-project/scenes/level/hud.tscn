@@ -2,9 +2,12 @@
 
 [ext_resource type="Script" uid="uid://dsfcxtl4x6icu" path="res://scripts/level/hud.gd" id="1_0r3y4"]
 [ext_resource type="FontFile" uid="uid://c8qfbipcr40ng" path="res://assets/font/barlow_black.ttf" id="1_wrg08"]
+[ext_resource type="PackedScene" uid="uid://c6o8q51v43xlw" path="res://scenes/main/main.tscn" id="2_0ql43"]
 
 [node name="Hud" type="Node2D" unique_id=736781670]
 script = ExtResource("1_0r3y4")
+target_scene = ExtResource("2_0ql43")
+play_time = 20.0
 
 [node name="Score" type="Label" parent="." unique_id=863151636]
 offset_left = 50.0
