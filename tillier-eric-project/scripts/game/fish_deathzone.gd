@@ -2,7 +2,6 @@ extends Node2D
 
 signal fish_entered_in_death_zone(fishID: int)
 
-
 func _on_up_death_zone_area_entered(area: Area2D) -> void:
 	fish_entered_in_death_zone.emit(area.get_instance_id())
 
