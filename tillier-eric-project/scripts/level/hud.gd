@@ -1,6 +1,6 @@
 extends Node2D
 
-@export var target_scene: PackedScene
+const MAIN_MENU_SCENE := "res://scenes/main/main.tscn"
 @export var play_time: float
 
 @onready var score_amount: Label = $ScoreAmount
@@ -28,5 +28,5 @@ func calculate_play_time(delta: float) -> void:
 	play_time -= delta
 	$Timer.text = str("%d" %play_time)
 	if play_time <= 0.0:
-		get_tree().change_scene_to_packed(target_scene)
+		get_tree().change_scene_to_file(MAIN_MENU_SCENE)
 		pass

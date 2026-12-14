@@ -26,4 +26,3 @@ _fish_to_spawn = ExtResource("8_x5do8")
 [node name="FishDeathzone" parent="." unique_id=48906897 instance=ExtResource("6_rrjv7")]
 
 [node name="Hud" parent="." unique_id=736781670 instance=ExtResource("7_k3kgp")]
-play_time = 120.0
