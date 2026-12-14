@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://csssknfkpwgy4"]
 
 [ext_resource type="Script" uid="uid://b7lr8mn05w50u" path="res://scripts/level/level1_background.gd" id="1_efahj"]
+[ext_resource type="AudioStream" uid="uid://dbctbl1ahn8sy" path="res://assets/music/main_background_music.mp3" id="2_d4fdp"]
 [ext_resource type="Texture2D" uid="uid://b0qtfo17508vx" path="res://assets/background/level1_background.jpg" id="3_lp866"]
 [ext_resource type="PackedScene" uid="uid://pvnh1iy24r32" path="res://scenes/game/fish_spawner.tscn" id="4_otcpv"]
 [ext_resource type="PackedScene" uid="uid://wknrfihwdoir" path="res://scenes/game/fish_deathzone.tscn" id="6_rrjv7"]
@@ -11,7 +12,9 @@
 script = ExtResource("1_efahj")
 
 [node name="Level1BackgroundMusic" type="AudioStreamPlayer2D" parent="." unique_id=648240412]
+stream = ExtResource("2_d4fdp")
 autoplay = true
+parameters/looping = true
 
 [node name="Background" type="Sprite2D" parent="." unique_id=1311427835]
 position = Vector2(960, 540)
@@ -23,4 +26,4 @@ _fish_to_spawn = ExtResource("8_x5do8")
 [node name="FishDeathzone" parent="." unique_id=48906897 instance=ExtResource("6_rrjv7")]
 
 [node name="Hud" parent="." unique_id=736781670 instance=ExtResource("7_k3kgp")]
-play_time = 20.0
+play_time = 120.0

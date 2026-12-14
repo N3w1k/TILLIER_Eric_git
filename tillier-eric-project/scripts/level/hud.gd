@@ -1,7 +1,6 @@
 extends Node2D
 
 @export var play_time: float
-@export var target_scene: PackedScene
 
 @onready var score_amount: Label = $ScoreAmount
 @onready var timer: Label = $Timer
@@ -27,6 +26,5 @@ func update_score(fish_score: int) -> int:
 func calculate_play_time(delta: float) -> void:
 	play_time -= delta
 	$Timer.text = str("%d" %play_time)
-	if play_time <= 0.0:
-		get_tree().change_scene_to_packed(target_scene)
-		
+	if play_time == 0.0:
+		pass
