@@ -19,18 +19,19 @@ func _ready() -> void:
 	
 func _process(_delta: float) -> void:
 	move_fish(fish_speed, _delta)
-	_take_damage(1, fish_score)
+	_take_damage(1)
 
-func _take_damage(damage: int, score: int) -> void:
+func _take_damage(damage: int) -> void:
 	var _shape = $CollisionShape2D.get_shape()
 	var _zone : Rect2 = _shape.get_rect()
 	if Input.is_action_just_pressed("Hurt_fish") == true and _zone.has_point(get_local_mouse_position()) == true:
 		fish_hp -= damage
 		if fish_hp <= 0.0:
-			fish_killed.emit(score)
+			fish_killed.emit(fish_score)
+			print("Fish killed, score: ", fish_score)
 			$FishSprite.texture = skeleton_texture
 			orient_fish(-90.0)
-			fish_speed = 20.0
+			fish_speed = fish_speed * fish_scale
 			
 func texture_fish() -> void:
 	match randi() % 6:
