@@ -7,8 +7,8 @@ var has_fled: bool = false
 
 func _ready() -> void:
 	texture_fish()
-	scale_fish()
-	orient_fish()
+	scale_fish(fish_scale)
+	orient_fish(orientation_angle)
 	debug_fish()
 
 func _process(_delta: float) -> void:

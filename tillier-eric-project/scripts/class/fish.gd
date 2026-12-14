@@ -4,26 +4,26 @@ extends Node2D
 @export var fish_texture: Array[Texture]
 
 var fish_speed: float = randf_range(50.0, 600.0)
+var fish_scale: float = randf_range(0.5,1.5) 
+var orientation_angle : float = randf_range(-10.0, 10.0) 
 
 ## Move the fish in his looking direction. 
 func move_fish(speed: float, delta: float) -> void:
 	self.position += transform.x * speed * delta
 
 ## Orient the fish in a random looking direction depending on his position. 
-func orient_fish() -> void:
+func orient_fish(angle: float) -> void:
 	var _screen: Rect2 = get_viewport_rect() 
-	var _angle : float = randf_range(-10.0, 10.0) 
 	if self.global_position.x < _screen.position.x:
-		self.rotation_degrees = _angle
+		self.rotation_degrees = angle
 	else:
-		self.rotation_degrees = _angle + 180.0
+		self.rotation_degrees = angle + 180.0
 		$FishSprite.flip_v = true
 
 ## Give a random scale to the fish. 
-func scale_fish() -> void:
-	var _fish_scale: float = randf_range(0.5,1.5) 
-	$FishSprite.scale = Vector2.ONE * _fish_scale
-	$CollisionShape2D.scale  = Vector2.ONE * _fish_scale
+func scale_fish(scale: float) -> void:
+	$FishSprite.scale = Vector2.ONE * scale
+	$CollisionShape2D.scale  = Vector2.ONE * scale
 
 ## Add a random texture to the fish. 
 func texture_fish() -> void: 
