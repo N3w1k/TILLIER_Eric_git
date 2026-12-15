@@ -1,6 +1,6 @@
 extends Node2D
 
-const MAIN_MENU_SCENE := "res://scenes/main/main.tscn"
+const MAIN_MENU_SCENE := "res://scenes/main/main_background.tscn"
 @export var play_time: float
 
 @onready var score_amount: Label = $ScoreAmount

@@ -2,8 +2,8 @@
 
 [ext_resource type="Texture2D" uid="uid://jmiu5uyg1vdr" path="res://assets/background/game_name.png" id="1_l6cm7"]
 [ext_resource type="FontFile" uid="uid://c8qfbipcr40ng" path="res://assets/font/barlow_black.ttf" id="2_ekxnf"]
-[ext_resource type="Script" uid="uid://djgfvunrx0g3w" path="res://scenes/main/new_game.gd" id="3_byqcc"]
-[ext_resource type="PackedScene" uid="uid://cn3dk6q3c3fiu" path="res://scenes/level/level1.tscn" id="4_w6ykx"]
+[ext_resource type="Script" uid="uid://djgfvunrx0g3w" path="res://scripts/game/new_game.gd" id="3_byqcc"]
+[ext_resource type="PackedScene" uid="uid://vhbtrw3qve0" path="res://scenes/level/fish_level.tscn" id="4_w6ykx"]
 
 [node name="MainMenu" type="Control" unique_id=1416193404]
 layout_mode = 3

@@ -5,7 +5,7 @@
 [ext_resource type="AudioStream" uid="uid://dbctbl1ahn8sy" path="res://assets/music/main_background_music.mp3" id="1_dsutm"]
 [ext_resource type="PackedScene" uid="uid://cb4pso07s2swy" path="res://scenes/main/fish_background.tscn" id="3_tvtxm"]
 [ext_resource type="PackedScene" uid="uid://wknrfihwdoir" path="res://scenes/game/fish_deathzone.tscn" id="6_pstba"]
-[ext_resource type="PackedScene" uid="uid://dv86aemlcp5im" path="res://scenes/main/main_menu.tscn" id="7_cy2n4"]
+[ext_resource type="PackedScene" uid="uid://cb4pso07s2swy" path="res://scenes/main/fish_background.tscn" id="7_cy2n4"]
 [ext_resource type="PackedScene" uid="uid://pvnh1iy24r32" path="res://scenes/game/fish_spawner.tscn" id="10_pb8wb"]
 
 [node name="MainBackground" type="Node2D" unique_id=1614635249]
