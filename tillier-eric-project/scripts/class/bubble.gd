@@ -17,6 +17,7 @@ var time_win: int = 1
 func _ready() -> void:
 	scale_bubble(bubble_scale)
 	texture_bubble()
+	debug_bubble()
 	
 func _process(_delta: float) -> void:
 	rotate_bubble(bubble_speed, bubble_rotation, _delta, )
@@ -53,6 +54,8 @@ func _take_damage(damage: int) -> void:
 		if bubble_hp <= 0.0:
 			bubble_exploded.emit(time_win)
 			bubble_explode.play()
+			$BubbleSprite.visible = false
+			await get_tree().create_timer(1.23).timeout
 			queue_free()
 
 ## Debug bubble.

@@ -3,7 +3,7 @@ extends Node2D
 signal bubble_created (new_bubble)
 
 @export var _bubble_to_spawn: PackedScene
-@onready var spawner_point: Marker2D = $SpawnerPoint
+@onready var spawner_point: Marker2D = $SpawnPoint
 
 func _on_timer_timeout() -> void:
 	_spawn_bubble()
