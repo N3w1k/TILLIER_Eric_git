@@ -52,10 +52,10 @@ func _take_damage(damage: int) -> void:
 		bubble_click.play()
 		bubble_hp -= damage
 		if bubble_hp <= 0.0:
-			bubble_exploded.emit(time_win)
 			bubble_explode.play()
 			$BubbleSprite.visible = false
 			await get_tree().create_timer(1.23).timeout
+			bubble_exploded.emit(time_win)
 			queue_free()
 
 ## Debug bubble.
