@@ -7,7 +7,7 @@ signal bubble_exploded(time_win: int)
 @export var bubble_rotation: float
 
 @onready var bubble_explode: AudioStreamPlayer2D = $BubbleAudioExplode
-@onready var bubble_click: AudioStreamPlayer2D = $BubbleAudioCilck
+@onready var bubble_click: AudioStreamPlayer2D = $BubbleAudioClic
 
 var bubble_speed: float = randf_range(50.0, 600.0)
 var bubble_scale: float = randf_range(0.5,1.5) 
