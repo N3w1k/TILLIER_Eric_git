@@ -11,10 +11,9 @@
 [ext_resource type="Texture2D" uid="uid://d37dnvt66h2t6" path="res://assets/fish/fish_orange_skeleton_outline.png" id="5_whbx8"]
 [ext_resource type="Texture2D" uid="uid://bgbj4s52sksyh" path="res://assets/fish/fish_pink_outline.png" id="6_j3dp1"]
 [ext_resource type="Texture2D" uid="uid://d3013rswb515b" path="res://assets/fish/fish_pink_skeleton_outline.png" id="6_r8rm0"]
-[ext_resource type="AudioStream" uid="uid://bvpgi6sq3djik" path="res://assets/sound/fish_backgound_sound_female.wav" id="7_fyy6e"]
 [ext_resource type="Texture2D" uid="uid://bo315dse61ba" path="res://assets/fish/fish_red_outline.png" id="7_uj2hj"]
-[ext_resource type="AudioStream" uid="uid://b0h4eqv705chj" path="res://assets/sound/fish_backgound_sound_laugh.wav" id="9_1b33o"]
 [ext_resource type="Texture2D" uid="uid://bqie2b0vnxpxs" path="res://assets/fish/fish_orange.png" id="10_3abc0"]
+[ext_resource type="AudioStream" uid="uid://c1wkov71b3vr3" path="res://assets/sound/fish_background_click.wav" id="13_0oex3"]
 [ext_resource type="AudioStream" uid="uid://ixpnxx066x7h" path="res://assets/sound/fish_background_dead.wav" id="14_j3dp1"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_tgpmw"]
@@ -26,15 +25,11 @@ fish_skeleton_texture = Array[Texture]([ExtResource("2_j3dp1"), ExtResource("3_u
 fish_texture = Array[Texture]([ExtResource("7_uj2hj"), ExtResource("2_y20jd"), ExtResource("4_3v7rs"), ExtResource("5_0oex3"), ExtResource("6_j3dp1"), ExtResource("3_p8ug8")])
 
 [node name="FishAudioClic" type="AudioStreamPlayer2D" parent="." unique_id=2046284388]
-stream = ExtResource("7_fyy6e")
+stream = ExtResource("13_0oex3")
 attenuation = 4.1410527
 
 [node name="FishAudioDead" type="AudioStreamPlayer2D" parent="." unique_id=1974885605]
 stream = ExtResource("14_j3dp1")
-attenuation = 4.1410527
-
-[node name="FishAudioFled" type="AudioStreamPlayer2D" parent="." unique_id=259222458]
-stream = ExtResource("9_1b33o")
 attenuation = 4.1410527
 
 [node name="FishSprite" type="Sprite2D" parent="." unique_id=1680499473]

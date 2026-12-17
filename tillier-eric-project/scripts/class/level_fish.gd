@@ -9,6 +9,7 @@ enum FishType { RED, BLUE, GREEN, ORANGE, PINK, BROWN }
 @export var fish_skeleton_texture: Array[Texture]
 
 @onready var fish_dead: AudioStreamPlayer2D = $FishAudioDead
+@onready var fish_click: AudioStreamPlayer2D = $FishAudioClic
 
 var fish_hp: int = 10 * fish_scale
 var fish_score: int
@@ -29,6 +30,7 @@ func _take_damage(damage: int) -> bool:
 	var _zone : Rect2 = _shape.get_rect()
 	if is_dead == false:
 		if Input.is_action_just_pressed("Hurt_fish") == true and _zone.has_point(get_local_mouse_position()) == true:
+			fish_click.play()
 			fish_hp -= damage
 			if fish_hp <= 0.0:
 				fish_killed.emit(fish_score)
