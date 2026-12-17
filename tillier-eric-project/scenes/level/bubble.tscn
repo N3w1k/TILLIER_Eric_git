@@ -4,23 +4,22 @@
 [ext_resource type="Texture2D" uid="uid://cm3brrtw8wn5b" path="res://assets/bubble/bubble_a.png" id="2_4by44"]
 [ext_resource type="Texture2D" uid="uid://bj8hfu4a4dndp" path="res://assets/bubble/bubble_b.png" id="3_4hnp2"]
 [ext_resource type="Texture2D" uid="uid://dfp1up1eghd24" path="res://assets/bubble/bubble_c.png" id="4_irdbb"]
-[ext_resource type="AudioStream" uid="uid://c1wkov71b3vr3" path="res://assets/sound/fish_background_click.wav" id="13_qyvd6"]
-[ext_resource type="AudioStream" uid="uid://ixpnxx066x7h" path="res://assets/sound/fish_background_dead.wav" id="14_5ed5m"]
+[ext_resource type="AudioStream" uid="uid://bmyv5fupnbj8r" path="res://assets/sound/bubble_click_sound.wav" id="5_04aal"]
+[ext_resource type="AudioStream" uid="uid://djcjf4n0mt7tk" path="res://assets/sound/bubble_explode_sound.wav" id="6_4by44"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_tgpmw"]
 radius = 28.55
 
 [node name="Bubble" type="Area2D" unique_id=1670019052]
 script = ExtResource("1_04aal")
-bubble_texture = Array[Texture]([ExtResource("2_4by44"), ExtResource("3_4hnp2"), ExtResource("4_irdbb")])
-bubble_rotation = 5.0
+bubble_texture = Array[Texture]([ExtResource("4_irdbb"), ExtResource("3_4hnp2"), ExtResource("2_4by44")])
 
 [node name="BubbleAudioClic" type="AudioStreamPlayer2D" parent="." unique_id=2046284388]
-stream = ExtResource("13_qyvd6")
+stream = ExtResource("5_04aal")
 attenuation = 4.1410527
 
-[node name="BubbleAudioExplode" type="AudioStreamPlayer2D" parent="." unique_id=1974885605]
-stream = ExtResource("14_5ed5m")
+[node name="BubbleAudioExplode" type="AudioStreamPlayer2D" parent="." unique_id=178002955]
+stream = ExtResource("6_4by44")
 attenuation = 4.1410527
 
 [node name="BubbleSprite" type="Sprite2D" parent="." unique_id=1680499473]

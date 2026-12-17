@@ -7,11 +7,11 @@ signal bubble_exploded(time_win: int)
 @export var bubble_rotation: float
 
 @onready var bubble_explode: AudioStreamPlayer2D = $BubbleAudioExplode
-@onready var bubble_click: AudioStreamPlayer2D = $BubbleAudioCilck
+@onready var bubble_click: AudioStreamPlayer2D = $BubbleAudioClic
 
 var bubble_speed: float = randf_range(50.0, 600.0)
 var bubble_scale: float = randf_range(0.5,1.5) 
-var bubble_hp: float = 10 * bubble_scale 
+var bubble_hp: float = 1 * bubble_scale 
 var time_win: int = 1
 
 func _ready() -> void:
@@ -29,7 +29,7 @@ func rotate_bubble(_speed: float, _rotation: float, delta) -> void:
 
 ## Move and rotation of the bubble.
 func move_bubble(speed: float, delta: float) -> void:
-	self.position += transform.x * speed * delta
+	self.position += Vector2.UP * speed * delta
 
 ## Give a random scale to the fish. 
 func scale_bubble(_scale: float) -> void:
@@ -53,6 +53,7 @@ func _take_damage(damage: int) -> void:
 		if bubble_hp <= 0.0:
 			bubble_exploded.emit(time_win)
 			bubble_explode.play()
+			queue_free()
 
 ## Debug bubble.
 func debug_bubble() -> void: 	
