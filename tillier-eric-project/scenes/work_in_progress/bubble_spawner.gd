@@ -4,8 +4,7 @@ extends Node2D
 @export var time: float 
 @onready var spawner_point: Marker2D = $SpawnerPoint
 
-func _on_timer_timeout() -> void:
-	_spawn_bubble()
+
 
 ## Used to spawn fish.
 func _spawn_bubble()-> void:

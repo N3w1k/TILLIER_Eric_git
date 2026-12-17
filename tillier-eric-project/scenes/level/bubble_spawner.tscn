@@ -16,3 +16,5 @@ texture = ExtResource("1_58djk")
 
 [node name="SpawnPoint" type="Marker2D" parent="." unique_id=1338990352]
 position = Vector2(960, 1150)
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

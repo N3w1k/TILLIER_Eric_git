@@ -1,33 +1,38 @@
 class_name Bubble
 extends Node2D
 
+signal bubble_exploded(time_win: int)
+
 @export var bubble_texture: Array[Texture]
 @export var bubble_rotation: float
 
+@onready var bubble_explode: AudioStreamPlayer2D = $BubbleAudioExplode
+@onready var bubble_click: AudioStreamPlayer2D = $BubbleAudioCilck
+
 var bubble_speed: float = randf_range(50.0, 600.0)
 var bubble_scale: float = randf_range(0.5,1.5) 
+var bubble_hp: float = 10 * bubble_scale 
+var time_win: int = 1
 
 func _ready() -> void:
 	scale_bubble(bubble_scale)
 	texture_bubble()
-
 	
 func _process(_delta: float) -> void:
 	rotate_bubble(bubble_speed, bubble_rotation, _delta, )
 	move_bubble(bubble_speed, _delta)
 	kill_bubble()
+	_take_damage(1)
 
-
-func rotate_bubble(speed: float, roration: float, delta) -> void:
+func rotate_bubble(_speed: float, _rotation: float, delta) -> void:
 	self.rotation += bubble_rotation * bubble_speed * delta
-
 
 ## Move and rotation of the bubble.
 func move_bubble(speed: float, delta: float) -> void:
 	self.position += transform.x * speed * delta
 
 ## Give a random scale to the fish. 
-func scale_bubble(scale: float) -> void:
+func scale_bubble(_scale: float) -> void:
 	$BubbleSprite.scale = Vector2.ONE * scale
 	$CollisionShape2D.scale  = Vector2.ONE * scale
 
@@ -39,7 +44,17 @@ func kill_bubble() -> void:
 	if not get_viewport_rect().grow(200).has_point(global_position):
 		queue_free()
 
-## Debug fish.
+func _take_damage(damage: int) -> void:
+	var _shape = $CollisionShape2D.get_shape()
+	var _zone : Rect2 = _shape.get_rect()
+	if Input.is_action_just_pressed("Hurt_fish") == true and _zone.has_point(get_local_mouse_position()) == true:
+		bubble_click.play()
+		bubble_hp -= damage
+		if bubble_hp <= 0.0:
+			bubble_exploded.emit(time_win)
+			bubble_explode.play()
+
+## Debug bubble.
 func debug_bubble() -> void: 	
 	var _bubble_stats  := {
 		"Texture": $BubbleSprite.texture,
