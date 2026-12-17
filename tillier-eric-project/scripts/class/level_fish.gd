@@ -8,6 +8,8 @@ enum FishType { RED, BLUE, GREEN, ORANGE, PINK, BROWN }
 
 @export var fish_skeleton_texture: Array[Texture]
 
+@onready var fish_dead: AudioStreamPlayer2D = $FishAudioDead
+
 var fish_hp: int = 10 * fish_scale
 var fish_score: int
 var skeleton_texture: Texture
@@ -34,6 +36,8 @@ func _take_damage(damage: int) -> bool:
 				orient_fish(-90.0)
 				fish_speed = fish_speed * fish_scale
 				is_dead = true
+				fish_dead.play()
+				
 	return is_dead
 	
 func texture_fish() -> void:

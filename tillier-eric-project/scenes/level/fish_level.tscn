@@ -13,9 +13,9 @@
 [ext_resource type="Texture2D" uid="uid://d3013rswb515b" path="res://assets/fish/fish_pink_skeleton_outline.png" id="6_r8rm0"]
 [ext_resource type="AudioStream" uid="uid://bvpgi6sq3djik" path="res://assets/sound/fish_backgound_sound_female.wav" id="7_fyy6e"]
 [ext_resource type="Texture2D" uid="uid://bo315dse61ba" path="res://assets/fish/fish_red_outline.png" id="7_uj2hj"]
-[ext_resource type="AudioStream" uid="uid://dvml14tudmd5p" path="res://assets/sound/fish_backgound_sound_male.wav" id="8_60tao"]
 [ext_resource type="AudioStream" uid="uid://b0h4eqv705chj" path="res://assets/sound/fish_backgound_sound_laugh.wav" id="9_1b33o"]
 [ext_resource type="Texture2D" uid="uid://bqie2b0vnxpxs" path="res://assets/fish/fish_orange.png" id="10_3abc0"]
+[ext_resource type="AudioStream" uid="uid://ixpnxx066x7h" path="res://assets/sound/fish_background_dead.wav" id="14_j3dp1"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_tgpmw"]
 radius = 58.00862
@@ -30,7 +30,7 @@ stream = ExtResource("7_fyy6e")
 attenuation = 4.1410527
 
 [node name="FishAudioDead" type="AudioStreamPlayer2D" parent="." unique_id=1974885605]
-stream = ExtResource("8_60tao")
+stream = ExtResource("14_j3dp1")
 attenuation = 4.1410527
 
 [node name="FishAudioFled" type="AudioStreamPlayer2D" parent="." unique_id=259222458]
