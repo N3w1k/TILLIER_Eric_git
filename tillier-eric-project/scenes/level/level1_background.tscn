@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://pvnh1iy24r32" path="res://scenes/game/fish_spawner.tscn" id="4_otcpv"]
 [ext_resource type="PackedScene" uid="uid://wknrfihwdoir" path="res://scenes/game/fish_deathzone.tscn" id="6_rrjv7"]
 [ext_resource type="PackedScene" uid="uid://d0bw6vs3ge0h8" path="res://scenes/level/hud.tscn" id="7_k3kgp"]
+[ext_resource type="PackedScene" uid="uid://epxgix2qbhv0" path="res://scenes/level/bubble_spawner.tscn" id="8_efahj"]
 [ext_resource type="PackedScene" uid="uid://vhbtrw3qve0" path="res://scenes/level/fish_level.tscn" id="8_x5do8"]
 
 [node name="Level1Background" type="Node2D" unique_id=1614635249]
@@ -26,3 +27,5 @@ _fish_to_spawn = ExtResource("8_x5do8")
 [node name="FishDeathzone" parent="." unique_id=48906897 instance=ExtResource("6_rrjv7")]
 
 [node name="Hud" parent="." unique_id=736781670 instance=ExtResource("7_k3kgp")]
+
+[node name="BubbleSpawner" parent="." unique_id=1975042965 instance=ExtResource("8_efahj")]

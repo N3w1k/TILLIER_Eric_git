@@ -17,6 +17,7 @@ func _process(_delta: float) -> void:
 func connect_signal() -> void:
 	$FishSpawner.fish_created.connect(Fish_to_kill)
 	$FishSpawner.fish_created.connect(Update_score)
+	$BubbleSpawner.bubble_created.connect(Update_time)
 	
 
 func Fish_to_kill(dead_fish: Fish) -> void:

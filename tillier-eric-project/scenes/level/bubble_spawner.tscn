@@ -1,8 +1,10 @@
 [gd_scene format=3 uid="uid://epxgix2qbhv0"]
 
 [ext_resource type="Texture2D" uid="uid://c4tgbic2j4yrg" path="res://assets/background/spawning_zone.jpg" id="1_58djk"]
+[ext_resource type="Script" uid="uid://pbrwb4lqxu6j" path="res://scripts/bubble_spawner.gd" id="1_kdso1"]
 
 [node name="BubbleSpawner" type="Node2D" unique_id=1975042965]
+script = ExtResource("1_kdso1")
 
 [node name="SpawnerDown" type="Sprite2D" parent="." unique_id=1143200351]
 position = Vector2(960, 1150)
@@ -13,3 +15,4 @@ texture = ExtResource("1_58djk")
 [node name="Timer" type="Timer" parent="." unique_id=1634570700]
 
 [node name="SpawnPoint" type="Marker2D" parent="." unique_id=1338990352]
+position = Vector2(960, 1150)
