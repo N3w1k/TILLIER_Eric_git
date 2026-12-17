@@ -19,7 +19,7 @@ func _process(delta: float) -> void:
 	calculate_play_time(delta)
 	pass
 
-func update_score(fish_score: int) -> int:
+func update_hud_score(fish_score: int) -> int:
 	global_score += fish_score
 	$ScoreAmount.text = str(global_score)
 	return global_score
@@ -29,3 +29,6 @@ func calculate_play_time(delta: float) -> void:
 	$Timer.text = str("%d" %play_time)
 	if play_time <= 0.0:
 		get_tree().change_scene_to_file(MAIN_MENU_SCENE)
+
+func update_play_time(time_win: float) -> void:
+	play_time += time_win

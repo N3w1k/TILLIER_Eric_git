@@ -1,7 +1,8 @@
 extends Node2D
 
+signal bubble_created (new_bubble)
+
 @export var _bubble_to_spawn: PackedScene
-@export var time: float 
 @onready var spawner_point: Marker2D = $SpawnerPoint
 
 func _on_timer_timeout() -> void:
@@ -14,4 +15,5 @@ func _spawn_bubble()-> void:
 		var new_bubble = _bubble_to_spawn.instantiate()
 		new_bubble.position = spawner_point.position
 		add_child(new_bubble)
+		bubble_created.emit(new_bubble)
 		await get_tree().create_timer(1).timeout
