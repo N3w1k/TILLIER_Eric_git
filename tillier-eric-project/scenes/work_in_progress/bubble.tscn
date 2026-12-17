@@ -1,3 +1,15 @@
 [gd_scene format=3 uid="uid://epxgix2qbhv0"]
 
-[node name="Node2D" type="Node2D" unique_id=1975042965]
+[ext_resource type="Texture2D" uid="uid://c4tgbic2j4yrg" path="res://assets/background/spawning_zone.jpg" id="1_58djk"]
+
+[node name="BubbleSpawner" type="Node2D" unique_id=1975042965]
+
+[node name="SpawnerDown" type="Sprite2D" parent="." unique_id=1143200351]
+position = Vector2(960, 1150)
+rotation = 1.5707964
+scale = Vector2(1, 1.6429085)
+texture = ExtResource("1_58djk")
+
+[node name="Timer" type="Timer" parent="." unique_id=1634570700]
+
+[node name="SpawnPoint" type="Marker2D" parent="." unique_id=1338990352]
