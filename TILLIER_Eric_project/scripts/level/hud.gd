@@ -1,7 +1,7 @@
 extends Node2D
 
 #const MAIN_MENU_SCENE := "res://scenes/main/main.tscn"
-const CREDITS_SCENE := "res://scenes/credits.tscn"
+const CREDITS_SCENE := "res://scenes/main/credits.tscn"
 
 
 @export var play_time: float
