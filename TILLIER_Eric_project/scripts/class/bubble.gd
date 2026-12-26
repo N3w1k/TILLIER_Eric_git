@@ -4,7 +4,7 @@ extends Node2D
 signal bubble_exploded(time_win: int)
 
 @export var bubble_texture: Array[Texture]
-@export var bubble_rotation: float
+#@export var bubble_rotation: float
 
 @onready var bubble_explode: AudioStreamPlayer2D = $BubbleAudioExplode
 @onready var bubble_click: AudioStreamPlayer2D = $BubbleAudioClic
@@ -12,7 +12,7 @@ signal bubble_exploded(time_win: int)
 var bubble_speed: float = randf_range(50.0, 600.0)
 var bubble_scale: float = randf_range(0.5,1.5) 
 var bubble_hp: float = 1 * bubble_scale 
-var time_win: int = 1
+var time_win: float = 1.0 * bubble_scale
 
 func _ready() -> void:
 	scale_bubble(bubble_scale)
@@ -20,13 +20,13 @@ func _ready() -> void:
 	debug_bubble()
 	
 func _process(_delta: float) -> void:
-	rotate_bubble(bubble_speed, bubble_rotation, _delta, )
+	#rotate_bubble(bubble_speed, bubble_rotation, _delta, )
 	move_bubble(bubble_speed, _delta)
 	kill_bubble()
 	_take_damage(1)
 
-func rotate_bubble(_speed: float, _rotation: float, delta) -> void:
-	self.rotation += bubble_rotation * bubble_speed * delta
+#func rotate_bubble(_speed: float, _rotation: float, delta) -> void:
+	#self.rotation += bubble_rotation * bubble_speed * delta
 
 ## Move and rotation of the bubble.
 func move_bubble(speed: float, delta: float) -> void:

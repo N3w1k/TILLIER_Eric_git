@@ -8,7 +8,7 @@ signal bubble_created (new_bubble)
 func _on_timer_timeout() -> void:
 	_spawn_bubble()
 
-## Used to spawn fish.
+## Used to spawn bubbles.
 func _spawn_bubble()-> void:
 	spawner_point.position = Vector2(randf_range(100.0,1800.0), 1150.0 )
 	for bubble in range(3):

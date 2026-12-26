@@ -21,7 +21,7 @@ func orient_fish(angle: float) -> void:
 		$FishSprite.flip_v = true
 
 ## Give a random scale to the fish. 
-func scale_fish(scale: float) -> void:
+func scale_fish(_scale: float) -> void:
 	$FishSprite.scale = Vector2.ONE * scale
 	$CollisionShape2D.scale  = Vector2.ONE * scale
 
