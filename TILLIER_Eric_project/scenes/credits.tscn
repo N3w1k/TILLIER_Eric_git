@@ -1,3 +1,9 @@
 [gd_scene format=3 uid="uid://cb4s1u1yfptxq"]
 
+[ext_resource type="Texture2D" uid="uid://0xtfe8t5efd8" path="res://assets/introduction/black_screen.jpg" id="1_0bpdh"]
+
 [node name="Node2D" type="Node2D" unique_id=1954558161]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1343283776]
+position = Vector2(960, 540)
+texture = ExtResource("1_0bpdh")
