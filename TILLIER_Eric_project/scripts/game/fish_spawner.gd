@@ -8,7 +8,7 @@ signal fish_created (new_fish)
 func _on_timer_timeout() -> void:
 	_spawn_fish()
 
-## Used to spawn fish.
+#Used to spawn fish.
 func _spawn_fish()-> void:
 	var new_fish = _fish_to_spawn.instantiate()
 	var _side_to_spawn = randi() % 2

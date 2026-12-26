@@ -11,7 +11,7 @@ enum FishType { RED, BLUE, GREEN, ORANGE, PINK, BROWN }
 @onready var fish_dead: AudioStreamPlayer2D = $FishAudioDead
 @onready var fish_click: AudioStreamPlayer2D = $FishAudioClic
 
-var fish_hp: int = 10 * fish_scale
+var fish_hp: float = 10.0 * fish_scale
 var fish_score: int
 var skeleton_texture: Texture
 var is_dead: bool = false
