@@ -1,17 +1,29 @@
 [gd_scene format=3 uid="uid://cb4s1u1yfptxq"]
 
 [ext_resource type="Texture2D" uid="uid://0xtfe8t5efd8" path="res://assets/introduction/black_screen.jpg" id="1_0bpdh"]
+[ext_resource type="Script" uid="uid://i4c5il0twmqc" path="res://scenes/credits.gd" id="1_2fbfq"]
+[ext_resource type="AudioStream" uid="uid://bc5ueaopel7s1" path="res://assets/music/credits_music.mp3" id="2_8gwij"]
+[ext_resource type="Texture2D" uid="uid://b37kdemdlee51" path="res://assets/background/Credits.png" id="4_mah5v"]
 
 [node name="Credits" type="Node2D" unique_id=1954558161]
+script = ExtResource("1_2fbfq")
+speed = 64.0
 
 [node name="Timer" type="Timer" parent="." unique_id=2142884947]
+wait_time = 40.0
+autostart = true
 
 [node name="CreditsMusic" type="AudioStreamPlayer2D" parent="." unique_id=1899856156]
+stream = ExtResource("2_8gwij")
+autoplay = true
+parameters/looping = false
 
 [node name="Blackscreen" type="Sprite2D" parent="." unique_id=1343283776]
 position = Vector2(960, 540)
 texture = ExtResource("1_0bpdh")
 
-[node name="Intro" type="Sprite2D" parent="." unique_id=392185498]
-
 [node name="CreditsList" type="Sprite2D" parent="." unique_id=1528996955]
+position = Vector2(960, 1650)
+texture = ExtResource("4_mah5v")
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
