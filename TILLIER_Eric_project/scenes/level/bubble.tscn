@@ -11,6 +11,7 @@
 radius = 28.55
 
 [node name="Bubble" type="Area2D" unique_id=1670019052]
+position = Vector2(1025, 951)
 script = ExtResource("1_04aal")
 bubble_texture = Array[Texture]([ExtResource("4_irdbb"), ExtResource("3_4hnp2"), ExtResource("2_4by44")])
 

@@ -1,6 +1,6 @@
 extends Node2D
 
-signal fish_created(new_fish)
+signal fish_created (new_fish)
 
 @export var _fish_to_spawn: PackedScene
 @onready var spawner_point: Marker2D = $SpawnerPoint
