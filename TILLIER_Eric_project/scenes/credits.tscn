@@ -2,8 +2,16 @@
 
 [ext_resource type="Texture2D" uid="uid://0xtfe8t5efd8" path="res://assets/introduction/black_screen.jpg" id="1_0bpdh"]
 
-[node name="Node2D" type="Node2D" unique_id=1954558161]
+[node name="Credits" type="Node2D" unique_id=1954558161]
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1343283776]
+[node name="Timer" type="Timer" parent="." unique_id=2142884947]
+
+[node name="CreditsMusic" type="AudioStreamPlayer2D" parent="." unique_id=1899856156]
+
+[node name="Blackscreen" type="Sprite2D" parent="." unique_id=1343283776]
 position = Vector2(960, 540)
 texture = ExtResource("1_0bpdh")
+
+[node name="Intro" type="Sprite2D" parent="." unique_id=392185498]
+
+[node name="CreditsList" type="Sprite2D" parent="." unique_id=1528996955]
