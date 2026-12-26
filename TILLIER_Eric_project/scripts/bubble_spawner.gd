@@ -12,6 +12,7 @@ func _on_timer_timeout() -> void:
 func _spawn_bubble()-> void:
 	spawner_point.position = Vector2(randf_range(100.0,1800.0), 1150.0 )
 	for bubble in range(3):
+		spawner_point.position += Vector2(randf_range(-50.0,50.0), 0 )
 		var new_bubble = _bubble_to_spawn.instantiate()
 		new_bubble.position = spawner_point.position
 		add_child(new_bubble)
