@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cb4s1u1yfptxq"]
 
 [ext_resource type="Texture2D" uid="uid://0xtfe8t5efd8" path="res://assets/introduction/black_screen.jpg" id="1_0bpdh"]
-[ext_resource type="Script" uid="uid://i4c5il0twmqc" path="res://scenes/credits.gd" id="1_2fbfq"]
+[ext_resource type="Script" uid="uid://i4c5il0twmqc" path="res://scripts/main/credits.gd" id="1_2fbfq"]
 [ext_resource type="AudioStream" uid="uid://bc5ueaopel7s1" path="res://assets/music/credits_music.mp3" id="2_8gwij"]
 [ext_resource type="Texture2D" uid="uid://b37kdemdlee51" path="res://assets/background/Credits.png" id="4_mah5v"]
 

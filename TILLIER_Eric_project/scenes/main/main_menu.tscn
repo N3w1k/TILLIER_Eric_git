@@ -7,7 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://cn3dk6q3c3fiu" path="res://scenes/level/level1.tscn" id="4_w6ykx"]
 [ext_resource type="AudioStream" uid="uid://bgo3vqxqpwvgr" path="res://assets/sound/button_sound.wav" id="6_nm0l4"]
 [ext_resource type="Script" uid="uid://dratvqn5rehyp" path="res://scenes/main/credits.gd" id="7_nm0l4"]
-[ext_resource type="PackedScene" uid="uid://cb4s1u1yfptxq" path="res://scenes/credits.tscn" id="8_bxtry"]
+[ext_resource type="PackedScene" uid="uid://cb4s1u1yfptxq" path="res://scenes/main/credits.tscn" id="8_bxtry"]
 
 [node name="MainMenu" type="Control" unique_id=1416193404]
 layout_mode = 3
